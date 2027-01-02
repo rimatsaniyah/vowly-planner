@@ -11,12 +11,12 @@ Open `index.html` in a browser, or publish it with GitHub Pages: **Settings → 
 ## What's inside
 
 - **Home**: live countdown, next tasks, daily tip
-- **Timeline & Checklist**: 31 starter tasks, by month or by phase; planning length is adjustable (3 to 36 months, 12 by default)
+- **Timeline & Checklist**: 31 starter tasks, by month or by phase. Pick any start date, up to 48 months before the wedding, and the tasks spread from there to the day
 - **Budget & Cash Flow**: separate plans for the wedding day and after the wedding, estimate vs. deal price, who pays what, payments, due dates, hidden costs, emergency fund
 - **Vendors & PIC**: searchable list grouped by category, Plan A/B/C, quotes, contracts, and family/friend roles for the day
 - **Guests & Gifts**: invitations and pax counted separately, plus a log of cash and gifts received
 - **Inspiration & Playlist**: notes with images, colour palettes and links; songs for each moment
-- **Settings**: couple profile, avatars or photo, language, currency, backup
+- **Settings**: couple profile, avatars or photo, four colour themes, language, currency, backup
 
 ## Your data
 
@@ -24,4 +24,4 @@ Data stays in your browser on your device: text in `localStorage`, note images i
 
 To switch on the Instagram and email icons in the footer, fill in `LINKS` in the script section of `index.html`.
 
-Embedded fonts: Quicksand, Plus Jakarta Sans and Caveat (SIL Open Font License 1.1).
+Embedded fonts: Ibarra Real Nova, Karla, Pinyon Script and Nanum Pen Script (SIL Open Font License 1.1).
