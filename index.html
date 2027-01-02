@@ -114,6 +114,20 @@ select.status{width:auto;min-height:38px;padding:5px 32px 5px 14px;border-radius
 .ideas{background:var(--linen);border-radius:var(--r);padding:18px 20px;margin-bottom:18px}.ideas h2{font-size:16px;margin-bottom:11px}.ideas div{display:flex;flex-wrap:wrap;gap:8px}.ideas .chip{background:var(--card)}.ideas .chip:hover{background:var(--accent)}
 .note{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 18px 18px;display:flex;flex-direction:column;gap:10px}.n-color,.n-meet{background:var(--linen)}.note-top{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:12.5px;font-weight:600;margin-right:-8px}.note-top span{display:flex;align-items:center;gap:7px;flex:1}.note-top .ic{width:17px;height:17px}.note h3{font-size:17px;overflow-wrap:anywhere}.note p{white-space:pre-line;overflow-wrap:anywhere;font-size:14px}.note .chips{margin-top:auto;justify-content:space-between}.note .chips small{color:var(--muted);margin-left:auto}.note .chip{background:var(--accent)}.swatches{display:flex}.swatches i{width:36px;height:36px;border-radius:50%;border:2.5px solid #fff;box-shadow:0 0 0 1px var(--line);margin-right:-7px}
 
+/* monthly view, scopes, vendor rows, gifts, playlist, images */
+.view-by{display:flex;margin:0 0 12px}.view-by .lang button{padding:8px 15px;font-size:13px}.months .phase{flex:0 0 112px}.months .phase em{margin-left:5px}
+.add-here{width:36px;height:36px;background:var(--accent)}.add-here:hover{background:#DFD8CE}.sec-head{align-items:center}.sec-head h2{flex:1}
+select.mini{min-height:30px;padding:2px 26px 2px 10px;font-size:12px;margin-top:4px;max-width:100%;background-size:13px;background-position:right 8px center}.brow .bname select.mini{width:auto}.b-none{color:var(--muted)}
+.split small{display:block}.gift-line{width:100%;padding:12px 14px;margin-bottom:12px}.gift-line:hover{border-color:#BDB4A9}
+.tools.wrap{display:grid;grid-template-columns:1fr 1fr;gap:8px}.tools.wrap .search{grid-column:1/-1;max-width:none}.tools.wrap select{border-radius:99px;font-size:14px;padding-left:16px}
+.vrow{display:grid;grid-template-columns:minmax(0,1fr) auto 40px;gap:8px 10px;align-items:center;padding:13px 6px 15px}.vrow .row-main{grid-column:1/3;grid-row:1}.vrow .icon-btn{grid-column:3;grid-row:1}.vrow .plan{grid-row:2;grid-column:1;justify-self:start}.vrow .status:not(.plan){grid-row:2;grid-column:2/4;justify-self:end}.vprice{grid-row:3;grid-column:1/-1;font:700 15px/1.2 var(--disp)}.vprice:has(.dash){display:none}.vrow .chips{grid-column:1/-1}.p-A{background-color:var(--ink);color:#fff;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9.5 6 6 6-6'/%3E%3C/svg%3E")!important}select.plan.p-A{background-color:var(--ink)}select.plan.p-B{background-color:#DCD4C9}select.plan.p-none{background-color:var(--card);border-color:var(--line);color:var(--muted)}
+.moments{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-items:start}.moment{padding:16px}.moment .item-top{align-items:center;gap:8px}.moment h3{font-size:16px}.moment ol{list-style:none;padding:0;margin:10px 0 -4px}.moment li{display:flex;align-items:center;gap:8px;padding:6px 0;border-top:1px solid var(--line)}.moment li>.num{width:20px;text-align:center;color:var(--muted);font-size:13px}
+.shots{display:grid;gap:4px;border-radius:15px;overflow:hidden;margin:0 -6px}.shots.n2,.shots.n3{grid-template-columns:1fr 1fr}.shots.n3 button:first-child{grid-column:1/-1}.shots button{display:block;cursor:zoom-in}.shots button:focus-visible{outline-offset:-3px}.shots img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}.shots.n2 img{aspect-ratio:1}
+.drop{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}.thumb{position:relative;aspect-ratio:1}.thumb img{width:100%;height:100%;object-fit:cover;border-radius:13px;display:block}.thumb button{position:absolute;top:4px;right:4px;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center}.thumb .ic{width:14px;height:14px;stroke-width:2.4}.add-img{aspect-ratio:1;border:1.5px dashed #B5AAA0;border-radius:13px;display:grid;place-items:center;align-content:center;gap:5px;text-align:center;font-size:12px;font-weight:600;background:var(--card);padding:4px}.add-img:hover{background:var(--linen)}.btn:disabled{opacity:.5;cursor:wait}
+.viewer{padding-bottom:22px!important}.viewer img{display:block;max-width:100%;max-height:72dvh;margin:auto;border-radius:16px}dialog:has(.viewer){width:min(900px,calc(100vw - 32px))}
+
+.bname>div{min-width:0;flex:1}.brow .bname select.mini{display:block;max-width:100%}.nw{white-space:nowrap}.nw+span{display:inline-block}.ideas.after{margin:26px 0 0}
+
 /* settings */
 .settings{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}.settings h2{font-size:18px;margin-bottom:2px}.settings .form-grid,.photo-row{margin-top:16px}.photo-row{display:flex;gap:18px;align-items:center}.photo-row>div{display:flex;flex-wrap:wrap;gap:6px}.avatars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 8px;margin-top:20px}.av{display:grid;justify-items:center;align-content:start;gap:7px;text-align:center;font-size:12px;line-height:1.3;font-weight:600;color:var(--muted)}.av span{width:min(100%,82px);aspect-ratio:1;border-radius:50%;overflow:hidden;background:var(--linen);border:2px solid transparent;box-shadow:0 0 0 1px var(--line)}.av svg{display:block;width:100%;height:100%}.av:hover span{box-shadow:0 0 0 1.5px #A39C95}.av.on{color:var(--ink)}.av.on span{border-color:#fff;box-shadow:0 0 0 2.5px var(--ink)}
 .set-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0;min-height:62px}.set-row+.set-row{border-top:1px solid var(--line)}.set-row select{width:auto;min-width:0;max-width:210px}.data-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
@@ -127,7 +141,9 @@ dialog{border:0;padding:0;margin:auto;width:min(520px,calc(100vw - 32px));max-he
 
 @media (max-width:899px){#toast{bottom:calc(94px + env(safe-area-inset-bottom))}}
 @media (min-width:600px){.task{display:flex;padding:7px 4px}.task .due{margin:0}.stats.three,.stats.six{grid-template-columns:repeat(3,1fr)}.stats.three>:last-child{grid-column:auto}.stats.five{grid-template-columns:repeat(5,1fr)}.stats.five>*,.stats.five>:nth-child(-n+2){grid-column:auto}.guest{grid-template-columns:38px minmax(0,1fr) auto 132px;padding:9px 6px}.guest .status{grid-column:auto;width:100%;margin-left:4px}.pax{min-width:78px}.ring-art{display:block;position:absolute;right:26px;bottom:0;width:150px}.ring-art svg{display:block}.cd-pill{display:inline-flex}.seg3,.seg2{max-width:520px}}
+@media (min-width:700px){.tools.wrap{grid-template-columns:minmax(0,1fr) 190px 150px}.tools.wrap .search{grid-column:auto}.moments{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:900px){
+  .months{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));overflow:visible}
   #fabWrap{display:none}.only-desk{display:block}
   #top{padding-block:14px;border-color:var(--line)}
   .shell{display:grid;grid-template-columns:214px minmax(0,1fr);gap:34px;padding-top:24px}
@@ -138,7 +154,7 @@ dialog{border:0;padding:0;margin:auto;width:min(520px,calc(100vw - 32px));max-he
   .countdown{border-radius:0 0 28px 28px;padding:22px 30px}.cd-text b{font-size:40px}.quick{gap:14px}.quick .card{min-height:104px;font-size:14px}
   .settings{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start}.dlg-foot .btn,.btn{min-height:42px}.btn.sm{min-height:36px}
 }
-@media (min-width:1120px){.home{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;align-items:start}.home-side .sec-head{margin-top:2px}.stats.six b{font-size:18px}}
+@media (min-width:1120px){.vrow{grid-template-columns:118px minmax(130px,1fr) 118px 122px minmax(0,300px) 40px;padding:10px 6px}.vrow>*,.vrow .row-main,.vrow .plan,.vrow .status:not(.plan),.vprice,.vrow .icon-btn,.vrow .chips{grid-column:auto;grid-row:auto;justify-self:stretch}.vprice{text-align:right;font-size:14px}.vprice:has(.dash){display:block}.vrow .chips,.vrow .chips:empty{display:flex;gap:6px}.vrow .chip{min-height:30px;padding:0 10px;font-size:12px}.home{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;align-items:start}.home-side .sec-head{margin-top:2px}.stats.six b{font-size:18px}}
 @media (min-width:900px) and (max-width:1119px){.home-side{display:grid;grid-template-columns:1.3fr 1fr;gap:20px;align-items:end}}
 @media (prefers-reduced-motion:reduce){*,*::before{transition-duration:.01ms!important;animation:none!important}}
 @media print{#fabWrap,#top,#side,#foot,#toast,.btn{display:none!important}}
@@ -203,6 +219,10 @@ const ICON = {
   music:'<circle cx="7.5" cy="17.5" r="2.8"/><circle cx="17" cy="15.5" r="2.8"/><path d="M10.3 17.5V6.5l9.5-2v11"/>',
   doc:'<path d="M6 3.5h8l4.5 4.5v11a1.5 1.5 0 0 1-1.5 1.5H6A1.5 1.5 0 0 1 4.5 19V5A1.5 1.5 0 0 1 6 3.5z"/><path d="M14 3.5V8h4.5M8 12.5h7M8 16h4.5"/>',
   car:'<path d="M4 16.5v-3.8l2-5a2 2 0 0 1 1.9-1.2h8.2A2 2 0 0 1 18 7.7l2 5v3.8a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM4.2 12.5h15.6M7 15h1.5M15.5 15H17"/><path d="M6 17.5v2M18 17.5v2"/>',
+  plane:'<path d="M20.5 3.5 3.5 10.5l6 3 3 6.5z"/><path d="m9.5 13.5 4.5-4"/>',
+  sofa:'<path d="M5.5 11V8a2.5 2.5 0 0 1 2.5-2.5h8A2.5 2.5 0 0 1 18.5 8v3"/><path d="M3.5 12.5a1.8 1.8 0 0 1 3.6 0V14h9.8v-1.5a1.8 1.8 0 0 1 3.6 0v5h-17zM6 17.5v2M18 17.5v2"/>',
+  copy:'<rect x="8.5" y="8.5" width="11.5" height="11.5" rx="2.5"/><path d="M15.5 8.5V6.5A2.5 2.5 0 0 0 13 4H6.5A2.5 2.5 0 0 0 4 6.5V13a2.5 2.5 0 0 0 2.5 2.5h2"/>',
+  rise:'<path d="M12 19V5M6.5 10.5 12 5l5.5 5.5"/>',
   clock:'<circle cx="12" cy="12" r="8.2"/><path d="M12 7.3V12l3 2"/>', bottle:'<path d="M10 3.5h4v4.3c0 1.2 2 2 2 4.7v6.5a1.5 1.5 0 0 1-1.5 1.5h-5A1.5 1.5 0 0 1 8 19v-6.5c0-2.7 2-3.5 2-4.7zM8 13h8M8 17h8"/>',
   tag:'<path d="M4 5.5A1.5 1.5 0 0 1 5.5 4h6L20 12.5 12.5 20 4 11.5z"/><path d="M8.3 8.3h.01" stroke-width="2.5"/>',
   talk:'<path d="M4 7a2.5 2.5 0 0 1 2.5-2.5h11A2.5 2.5 0 0 1 20 7v6.5a2.5 2.5 0 0 1-2.5 2.5H11l-4.5 4v-4A2.5 2.5 0 0 1 4 13.5z"/><path d="M12 13c-1.9-1.3-2.6-2.2-2.6-3.2 0-.8.5-1.3 1.2-1.3.6 0 1.1.3 1.4.9.3-.6.8-.9 1.4-.9.7 0 1.2.5 1.2 1.3 0 1-.7 1.9-2.6 3.2z"/>'
@@ -291,7 +311,7 @@ const art = (id, round) => `<svg viewBox="${round ? (id === 'rings' ? '28 14 164
 const COPY = {
   // navigation
   home:['Beranda','Home'], timeline:['Timeline & Checklist','Timeline & Checklist'], budget:['Anggaran & Arus Kas','Budget & Cash Flow'],
-  vendors:['Vendor & PIC','Vendors & PIC'], guests:['Tamu & RSVP','Guests & RSVPs'], notes:['Inspirasi & Catatan','Inspiration & Notes'], settings:['Pengaturan','Settings'],
+  vendors:['Vendor & PIC','Vendors & PIC'], guests:['Tamu & Hadiah','Guests & Gifts'], notes:['Inspirasi & Playlist','Inspiration & Playlist'], settings:['Pengaturan','Settings'],
   tagline:['Wedding Planner','Wedding Planner'], menu:['Menu fitur','Feature menu'], closeMenu:['Tutup menu','Close menu'], profile:['Profil & pengaturan','Profile & settings'], language:['Bahasa','Language'],
   skip:['Lompat ke konten','Skip to content'], scriptNote:['Hari bahagiamu, kami bantu sedikit','Your wedding, our little help'], footer:['Dibuat dengan ♡','Crafted with ♡'],
   // generic
@@ -303,34 +323,42 @@ const COPY = {
   // notifications
   notif:['Pengingat','Reminders'], nNone:['Belum ada yang mendesak. Santai dulu, ya.','Nothing urgent right now. Take a breather.'], nDate:['Isi tanggal pernikahan agar pengingat aktif','Add your wedding date to switch on reminders'], nCatch:['{x} tugas awal perlu dikejar','{x} early tasks to catch up on'], nLate:['Lewat tenggat {x}','Was due {x}'], nDue:['Tenggat {x}','Due {x}'],
   // checklist
-  tlSub:['Dari H-18 bulan sampai hari H, satu per satu.','From 18 months out to the big day, one step at a time.'], ring:['Checklist Pernikahan','Wedding Checklist'], ringSub:['{a} dari {b} tugas selesai','{a} of {b} tasks done'], todo:['Belum','To Do'], done:['Selesai','Done'], addTask:['Tambah tugas','Add task'], editTask:['Ubah tugas','Edit task'], task:['Tugas','Task'], phase:['Fase','Phase'], allPhase:['Semua fase','All phases'], due:['Tenggat','Due date'], dueAuto:['Kosongkan untuk mengikuti tanggal pernikahan.','Leave empty to follow your wedding date.'], complete:['Selesai!','Complete!'], dueOn:['Tenggat: {x}','Due: {x}'], late:['Terlambat: {x}','Overdue: {x}'], catchUp:['Kejar dulu','Catch up'], mBefore:['{x} bulan sebelum','{x} months before'], mBefore1:['{x} bulan sebelum','{x} month before'], dBefore:['{x} hari sebelum','{x} days before'], dBefore1:['{x} hari sebelum','{x} day before'], dDay:['Hari H','Wedding day'], emptyTodo:['Tidak ada tugas tersisa di sini. Hebat!','Nothing left to do here. Lovely!'], emptyDone:['Belum ada yang selesai. Centang tugas pertama kalian, yuk.','Nothing done yet. Tick off your first task.'], emptyAll:['Belum ada tugas di fase ini.','No tasks in this phase yet.'], mark:['Tandai selesai: {x}','Mark done: {x}'], unmark:['Tandai belum: {x}','Mark not done: {x}'], phaseNow:['Sekarang','Now'],
+  tlSub:['Dari H-{x} bulan sampai hari H, satu per satu.','From {x} months out to the big day, one step at a time.'], ring:['Checklist Pernikahan','Wedding Checklist'], ringSub:['{a} dari {b} tugas selesai','{a} of {b} tasks done'], todo:['Belum','To Do'], done:['Selesai','Done'], addTask:['Tambah tugas','Add task'], editTask:['Ubah tugas','Edit task'], task:['Tugas','Task'], phase:['Fase','Phase'], allPhase:['Semua','All'], when:['Waktu','When'], byMonth:['Per bulan','By month'], byPhase:['Per fase','By phase'], lastWeek:['Minggu terakhir','Final week'], planEdit:['Atur timeline','Edit timeline'], planLen:['Mulai persiapan (bulan sebelum hari H)','Start planning (months before)'], planB:['Fase 2 mulai H-','Phase 2 starts at H-'], planC:['Fase 3 mulai H-','Phase 3 starts at H-'], planHelp:['Umumnya 12 bulan. Waktu semua tugas ikut menyesuaikan, kecuali yang tenggatnya kamu isi sendiri.','12 months is typical. Every task shifts to fit, except those with a due date you set yourself.'], planPhaseHelp:['Dipakai di tampilan Per fase.','Used in the By phase view.'], addHere:['Tambah tugas di {x}','Add a task in {x}'], tPlan:['Timeline disesuaikan jadi {x} bulan','Timeline now runs {x} months'], due:['Tenggat','Due date'], dueAuto:['Kosongkan untuk mengikuti pilihan waktu.','Leave empty to follow the timing above.'], complete:['Selesai!','Complete!'], dueOn:['Tenggat: {x}','Due: {x}'], late:['Terlambat: {x}','Overdue: {x}'], catchUp:['Kejar dulu','Catch up'], mBefore:['{x} bulan sebelum','{x} months before'], mBefore1:['{x} bulan sebelum','{x} month before'], dBefore:['{x} hari sebelum','{x} days before'], dBefore1:['{x} hari sebelum','{x} day before'], dDay:['Hari H','Wedding day'], emptyTodo:['Tidak ada tugas tersisa di sini. Hebat!','Nothing left to do here. Lovely!'], emptyDone:['Belum ada yang selesai. Centang tugas pertama kalian, yuk.','Nothing done yet. Tick off your first task.'], emptyAll:['Belum ada tugas di sini.','No tasks here yet.'], mark:['Tandai selesai: {x}','Mark done: {x}'], unmark:['Tandai belum: {x}','Mark not done: {x}'], phaseNow:['Sekarang','Now'],
   // budget
   bdSub:['Jaga pengeluaran tetap rapi tanpa bantuan WO.','Keep spending under control without a planner.'], tabSum:['Ringkasan','Summary'], tabFlow:['Arus Kas','Cash Flow'], tabDue:['Jatuh Tempo','Due Dates'], cap:['Batas total anggaran','Total budget cap'], setCap:['Tentukan anggaran','Set budget'], capPct:['Dana darurat (%)','Emergency fund (%)'], est:['Estimasi Awal','Initial Estimate'], deal:['Harga Deal','Deal Price'], dealFull:['Harga Deal (Kontrak)','Deal Price (Contract)'], vari:['Selisih','Variance'], paid:['Terbayar','Paid'], remain:['Sisa Bayar','Remaining'], emergency:['Dana Darurat','Emergency Fund'], committed:['Terencana','Planned'], free:['Masih bebas','Still free'], over:['Melebihi batas','Over the cap'], item:['Pos','Item'], addItem:['Tambah pos','Add item'], editItem:['Ubah pos','Edit item'], mainItems:['Pos Utama','Main items'], hidden:['Biaya Tersembunyi','Hidden costs'], hiddenSub:['Sering terlewat. Tanyakan sebelum tanda tangan kontrak.','Often missed. Ask about these before signing.'], isHidden:['Kelompok','Group'], saved:['hemat','under'], overBy:['lebih','over'], variHelp:['Selisih = estimasi dikurangi harga deal. Terbayar terisi otomatis dari Arus Kas.','Variance = estimate minus deal price. Paid fills in automatically from Cash Flow.'], uncat:['{x} sudah dibayar tanpa pos anggaran','{x} paid without a budget item'],
+  scopeWed:['Hari Pernikahan','Wedding Day'], scopeAfter:['Setelah Menikah','After the Wedding'], scopeL:['Rencana anggaran','Budget plan'], capAfter:['Batas anggaran setelah menikah','After-wedding budget cap'], afterItems:['Kebutuhan Setelah Menikah','After-wedding needs'], afterSub:['Dihitung terpisah dari biaya acara.','Counted separately from the event.'], borne:['Ditanggung','Paid by side'], split:['Pembagian Biaya','Who pays what'], splitSub:['Pilih penanggung di tiap pos di bawah.','Choose who pays on each item below.'], sBride:['Pihak Wanita','Bride’s side'], sGroom:['Pihak Pria','Groom’s side'], sNone:['Belum dibagi','Not assigned'], sHalf:['termasuk ½ biaya bersama {x}','includes ½ of shared costs, {x}'],
   addIn:['Pemasukan','Income'], addOut:['Pengeluaran','Expense'], income:['Total Pemasukan','Money in'], expense:['Total Pengeluaran','Money out'], balance:['Saldo','Balance'], amount:['Jumlah','Amount'], payer:['Dibayar oleh / PIC','Paid by / PIC'], receiver:['Sumber / PIC','From / PIC'], receipt:['Tautan bukti (Google Drive)','Receipt link (Google Drive)'], receiptShort:['Bukti','Receipt'], newIn:['Catat pemasukan','Log income'], newOut:['Catat pengeluaran','Log expense'], editTx:['Ubah transaksi','Edit transaction'], emptyTx:['Belum ada transaksi. Catat tabungan pertama atau DP vendor kalian.','No transactions yet. Log your first savings or vendor deposit.'], desc:['Keterangan','Description'],
   addPay:['Tambah jadwal bayar','Add payment'], editPay:['Ubah jadwal bayar','Edit payment'], payTitle:['Pembayaran untuk','Payment for'], kind:['Jenis','Type'], emptyPay:['Belum ada jadwal bayar. Masukkan termin dari kontrak vendor supaya lonjakan biaya terlihat.','No payments scheduled. Add the instalments from your vendor contracts to spot spikes early.'], next30:['Jatuh tempo 30 hari','Due in 30 days'], allUnpaid:['Total belum dibayar','Total unpaid'], short:['Kurang {x} dari saldo saat ini','{x} short of your current balance'], enough:['Saldo saat ini cukup','Current balance covers it'], peak:['Bulan terberat','Heaviest month'], markPaid:['Tandai lunas','Mark as paid'], tPaid:['Dibayar dan dicatat di Arus Kas','Paid and logged in Cash Flow'], tUnpaid:['Dibatalkan dan dihapus dari Arus Kas','Undone and removed from Cash Flow'], settled:['Sudah dibayar','Paid'],
   // vendors
-  vdSub:['Semua kontak, penawaran, dan penanggung jawab di satu tempat.','Every contact, quote and person in charge in one place.'], tabVendor:['Vendor','Vendors'], tabPic:['PIC Keluarga & Teman','Family & Friend PICs'], addVendor:['Tambah vendor','Add vendor'], editVendor:['Ubah vendor','Edit vendor'], vname:['Nama vendor','Vendor name'], contact:['Kontak (telepon / Instagram)','Contact (phone / Instagram)'], quote:['Harga penawaran','Quoted price'], contract:['Tautan penawaran / kontrak','Quotation / contract link'], contractShort:['Penawaran / kontrak','Quote / contract'], emptyVendor:['Belum ada vendor. Mulai dari venue dan katering yang kalian lirik.','No vendors yet. Start with the venues and caterers you’re eyeing.'], emptyFilter:['Tidak ada yang cocok dengan filter ini.','Nothing matches this filter.'], useDeal:['Jadikan harga deal','Use as deal price'], tDeal:['Harga deal {x} diperbarui','{x} deal price updated'], isDeal:['Sudah jadi harga deal','Set as deal price'], picSub:['Tanpa WO, tiap urusan hari H butuh satu orang yang pegang.','Without a planner, every D-Day job needs one person on it.'], addPic:['Tambah PIC','Add PIC'], editPic:['Ubah PIC','Edit PIC'], role:['Tugas','Role'], picName:['Nama PIC','Person in charge'], phone:['Nomor telepon','Phone number'], unassigned:['Belum ada PIC','Nobody yet'], assign:['Tunjuk PIC','Assign'], brief:['Arahan singkat','Briefing notes'],
+  vdSub:['Semua kontak, penawaran, dan penanggung jawab di satu tempat.','Every contact, quote and person in charge in one place.'], tabVendor:['Vendor','Vendors'], tabPic:['PIC Keluarga & Teman','Family & Friend PICs'], addVendor:['Tambah vendor','Add vendor'], editVendor:['Ubah vendor','Edit vendor'], vname:['Nama vendor','Vendor name'], contact:['Kontak (telepon / Instagram)','Contact (phone / Instagram)'], quote:['Harga penawaran','Quoted price'], contract:['Tautan penawaran / kontrak','Quotation / contract link'], contractShort:['Kontrak','Contract'], emptyVendor:['Belum ada vendor. Pilih satu kategori di atas, lalu bandingkan Plan A sampai C.','No vendors yet. Pick a category above, then compare Plans A to C.'], vSearch:['Cari vendor, kontak, atau catatan','Search vendors, contacts or notes'], allCat:['Semua kategori','All categories'], allPlan:['Semua plan','All plans'], noCand:['Belum ada kandidat','No candidates yet'], addTo:['Tambah vendor {x}','Add a {x} vendor'], vCount:['{x} kandidat','{x} candidates'], vCount1:['{x} kandidat','{x} candidate'], emptyFilter:['Tidak ada yang cocok dengan filter ini.','Nothing matches this filter.'], useDeal:['Jadikan harga deal','Use as deal price'], tDeal:['Harga deal {x} diperbarui','{x} deal price updated'], isDeal:['Sudah jadi harga deal','Set as deal price'], picSub:['Tanpa WO, tiap urusan hari H butuh satu orang yang pegang.','Without a planner, every D-Day job needs one person on it.'], addPic:['Tambah PIC','Add PIC'], editPic:['Ubah PIC','Edit PIC'], role:['Tugas','Role'], picName:['Nama PIC','Person in charge'], phone:['Nomor telepon','Phone number'], unassigned:['Belum ada PIC','Nobody yet'], assign:['Tunjuk PIC','Assign'], brief:['Arahan singkat','Briefing notes'],
   // guests
   gsSub:['Undangan dan pax dihitung terpisah supaya katering pas.','Invitations and pax are counted separately, so catering adds up.'], addGuest:['Tambah tamu','Add guest'], addMany:['Tambah banyak','Add several'], editGuest:['Ubah tamu','Edit guest'], guestName:['Nama tamu / keluarga','Guest / family name'], side:['Pihak','Side'], invites:['Jumlah undangan','Invitations'], per:['Pax per undangan','Pax per invitation'], pax:['Total pax khusus','Custom total pax'], paxHelp:['Kosongkan untuk menghitung undangan × pax.','Leave empty to use invitations × pax.'], inv:['Undangan','Invitations'], tpax:['Total Pax','Total Pax'], att:['Hadir','Attending'], pend:['Menunggu','Pending'], decl:['Tidak hadir','Declined'], cater:['Siapkan katering untuk {a} pax dan {b} suvenir (satu per undangan, di luar yang tidak hadir).','Plan catering for {a} pax and {b} souvenirs (one per invitation, declined excluded).'], search:['Cari nama','Search names'], emptyGuest:['Daftar tamu masih kosong. Mulai dari keluarga inti dulu.','Your guest list is empty. Start with close family.'], manyHelp:['Tulis satu nama per baris. Jumlah bisa diubah nanti.','One name per line. You can adjust the numbers later.'], names:['Nama-nama','Names'], tMany:['{x} tamu ditambahkan','{x} guests added'], invShort:['{x} undangan','{x} inv.'],
+  // gifts
+  tabGuest:['Daftar Tamu','Guest List'], tabGift:['Angpao & Hadiah','Cash & Gifts'], gfSub:['Catat siapa memberi apa, supaya gampang berterima kasih dan membalas saat mereka punya acara.','Note who gave what, so thanking them and returning the gesture is easy.'], addGift:['Catat hadiah','Log a gift'], editGift:['Ubah hadiah','Edit gift'], giver:['Dari siapa','From'], gkind:['Jenis','Type'], gamt:['Nominal / perkiraan nilai','Amount / estimated value'], gitem:['Nama hadiah','Gift item'], gMoney:['Total uang','Total cash'], gItems:['Hadiah barang','Gift items'], gThanks:['Belum diucapkan terima kasih','Still to thank'], thanked:['Sudah berterima kasih','Thanked'], thank:['Tandai sudah berterima kasih: {x}','Mark as thanked: {x}'], emptyGift:['Belum ada catatan. Setelah acara, isi dari amplop dan kado yang diterima.','Nothing logged yet. After the day, add the envelopes and presents you received.'], gFlow:['Angpao dari {x} pemberi','Cash gifts from {x} people'], gFlow1:['Angpao dari {x} pemberi','Cash gift from {x} person'], gFlowSub:['Otomatis dari Angpao & Hadiah','Automatic from Cash & Gifts'], gNote:['Uang otomatis masuk ke Arus Kas, jadi tidak perlu dicatat dua kali.','Cash is added to Cash Flow for you, so there’s no need to log it twice.'],
+  // playlist
+  tabNote:['Catatan','Notes'], tabSong:['Playlist','Playlist'], plSub:['Lagu untuk tiap prosesi, siap dikirim ke MC atau band.','Songs for every moment, ready to send to your MC or band.'], addSong:['Tambah lagu','Add song'], editSong:['Ubah lagu','Edit song'], song:['Judul lagu','Song title'], artist:['Penyanyi','Artist'], moment:['Prosesi','Moment'], slink:['Tautan (Spotify / YouTube)','Link (Spotify / YouTube)'], addMoment:['Tambah prosesi','Add moment'], editMoment:['Ubah prosesi','Edit moment'], mname:['Nama prosesi','Moment name'], noSong:['Belum ada lagu','No songs yet'], listen:['Dengar','Listen'], findSong:['Cari di YouTube','Find on YouTube'], copyList:['Salin playlist','Copy playlist'], tCopied:['Playlist disalin. Tinggal tempel di chat.','Playlist copied. Paste it into a chat.'], tCopyBad:['Browser menolak menyalin. Coba lagi dari halaman ini.','Your browser blocked copying. Try again from this page.'], moveUp:['Naikkan: {x}','Move up: {x}'], addSongTo:['Tambah lagu untuk {x}','Add a song for {x}'], songs:['{x} lagu','{x} songs'], songs1:['{x} lagu','{x} song'],
   // notes
-  ntSub:['Kumpulkan ide, palet warna, dan notulen vendor.','Collect ideas, colour palettes and vendor minutes.'], addNote:['Tambah catatan','Add note'], editNote:['Ubah catatan','Edit note'], ntitle:['Judul','Title'], body:['Isi catatan','Note'], bodyHelp:['Tulis kode warna seperti #EAE5DE untuk menampilkan palet.','Type colour codes like #EAE5DE to show a palette.'], nlink:['Tautan (Pinterest / Drive)','Link (Pinterest / Drive)'], emptyNote:['Belum ada catatan. Simpan ide pertama yang bikin kalian jatuh hati.','No notes yet. Save the first idea you both fall for.'], ideas:['Cari ide di Pinterest','Find ideas on Pinterest'], pinned:['Sematkan di atas','Pin to top'], yes:['Ya','Yes'], no:['Tidak','No'],
+  ntSub:['Kumpulkan ide, palet warna, dan notulen vendor.','Collect ideas, colour palettes and vendor minutes.'], addNote:['Tambah catatan','Add note'], editNote:['Ubah catatan','Edit note'], ntitle:['Judul','Title'], body:['Isi catatan','Note'], bodyHelp:['Tulis kode warna seperti #EAE5DE untuk menampilkan palet.','Type colour codes like #EAE5DE to show a palette.'], nlink:['Tautan (Pinterest / Drive)','Link (Pinterest / Drive)'], emptyNote:['Belum ada catatan. Simpan ide pertama yang bikin kalian jatuh hati.','No notes yet. Save the first idea you both fall for.'], images:['Gambar','Images'], addImg:['Unggah gambar','Upload images'], imgHelp:['Maksimal 8 gambar. Bisa juga tempel (Ctrl+V).','Up to 8 images. You can also paste (Ctrl+V).'], rmImg:['Hapus gambar {x}','Remove image {x}'], viewImg:['Lihat gambar {x} dari {y}','View image {x} of {y}'], tImgBad:['Ada gambar yang tidak bisa dibaca. Coba JPG, PNG, atau WebP.','An image couldn’t be read. Try JPG, PNG or WebP.'], tImgMax:['Maksimal 8 gambar per catatan','Up to 8 images per note'], tImgStore:['Gambar tidak bisa disimpan di browser ini (penyimpanan penuh atau mode privat).','Images can’t be stored in this browser (storage full or private mode).'], ideas:['Cari ide di Pinterest','Find ideas on Pinterest'], pinned:['Sematkan di atas','Pin to top'], yes:['Ya','Yes'], no:['Tidak','No'],
   // settings
   stSub:['Profil pasangan, bahasa, dan cadangan data.','Couple profile, language and backups.'], couple:['Detail Pasangan','Couple details'], yourName:['Nama kamu','Your name'], partner:['Nama pasangan','Partner’s name'], wdate:['Tanggal pernikahan','Wedding date'], place:['Lokasi / kota acara','Event location / city'], concept:['Konsep','Concept'], conceptPh:['Mis. intimate garden, adat Jawa','E.g. intimate garden, modern heritage'], scale:['Skala acara','Event scale'], autosave:['Perubahan tersimpan otomatis di browser ini.','Changes save automatically in this browser.'], photo:['Foto & Avatar','Photo & avatar'], photoSub:['Unggah foto kalian atau pilih avatar.','Upload your own photo or pick an avatar.'], upload:['Unggah foto','Upload photo'], removePhoto:['Hapus foto','Remove photo'], prefs:['Preferensi','Preferences'], currency:['Mata uang','Currency'], tour:['Tur singkat','Mini-tour'], replay:['Ulangi tur','Replay tour'], data:['Data & Cadangan','Data & backup'], dataSub:['Data hanya ada di browser ini. Ekspor rutin supaya aman saat ganti perangkat.','Your data lives only in this browser. Export regularly so you can move devices safely.'], export:['Ekspor JSON','Export JSON'], import:['Impor JSON','Import JSON'], reset:['Reset semua data','Reset all data'], resetQ:['Hapus semua data?','Clear everything?'], resetBody:['Checklist, anggaran, tamu, vendor, catatan, dan profil akan dikosongkan. Ini tidak bisa diurungkan, jadi ekspor cadangan dulu bila perlu.','Your checklist, budget, guests, vendors, notes and profile will be cleared. This can’t be undone, so export a backup first if you need one.'], resetOk:['Ya, hapus semua','Yes, clear it all'], importQ:['Ganti data saat ini?','Replace your current data?'], importBody:['Isi cadangan akan menggantikan semua data yang ada di browser ini.','The backup will replace everything currently in this browser.'], importOk:['Ganti data','Replace data'],
   // tour
   tourSkip:['Lewati','Skip'], tourNext:['Lanjut','Next'], tourBack:['Kembali','Back'], tourEnd:['Isi detail kami','Add our details'], tourOf:['{a} dari {b}','{a} of {b}'],
   t1:['Selamat datang di Vowly-Planner','Welcome to Vowly-Planner'], t1b:['Ini beranda kalian: hitung mundur hari H, tugas terdekat, dan tips kecil setiap hari.','This is your dashboard: the countdown, your next tasks and a small tip every day.'],
   t2:['Tombol melayang di kiri bawah','The flying button, bottom left'], t2b:['Ketuk tombol ini kapan saja untuk pindah ke fitur lain.','Tap it any time to jump to another feature.'], t2d:['Semua fitur ada di sini','Every feature lives here'], t2db:['Pindah fitur dari menu samping ini. Di ponsel, menunya ada di tombol melayang kiri bawah.','Switch features from this side menu. On your phone, it becomes a flying button at the bottom left.'],
-  t3:['Anggaran & checklist saling terhubung','Budget and checklist work together'], t3b:['Bandingkan estimasi dengan harga deal, lalu catat pembayaran di Arus Kas. Sisa bayar terhitung sendiri, sementara checklist H-18 mengingatkan kapan harus booking.','Compare estimates with deal prices, then log payments in Cash Flow. What’s left is worked out for you, while the H-18 checklist tells you when to book.'],
+  t3:['Anggaran & checklist saling terhubung','Budget and checklist work together'], t3b:['Bandingkan estimasi dengan harga deal, lalu catat pembayaran di Arus Kas. Sisa bayar terhitung sendiri, sementara checklist per bulan mengingatkan kapan harus booking.','Compare estimates with deal prices, then log payments in Cash Flow. What’s left is worked out for you, while the monthly checklist tells you when to book.'],
   t4:['Profil & bahasa','Profile & language'], t4b:['Buka avatar ini untuk memilih avatar pasangan, mengisi tanggal pernikahan, dan berganti bahasa ID / EN.','Open this avatar to choose a couple portrait, add your wedding date and switch between ID / EN.']
 };
 
 /* option lists: value → [id, en] */
 const OPT = {
-  phase:{ p1:['H-18 s/d H-12','H-18 to H-12'], p2:['H-11 s/d H-6','H-11 to H-6'], p3:['H-5 s/d H-1','H-5 to H-1'], pd:['Hari H','H-Day'] },
   phaseName:{ p1:['Fondasi','Foundations'], p2:['Booking vendor','Booking vendors'], p3:['Detail & undangan','Details & invitations'], pd:['Minggu terakhir','The final week'] },
   pay:{ none:['Belum','Not Yet'], dp:['DP','DP'], inst:['Cicilan','Installment'], paid:['Lunas','Paid'] },
   kind:{ dp:['DP','DP'], inst:['Cicilan','Installment'], final:['Pelunasan','Final settlement'] },
   incat:{ in_savings:['Tabungan berdua','Our savings'], in_bride:['Keluarga mempelai wanita','Bride’s family'], in_groom:['Keluarga mempelai pria','Groom’s family'], in_gift:['Hadiah / angpao','Gifts'], in_other:['Lainnya','Other'] },
+  borne:{ '':['Belum dibagi','Not assigned'], bride:['Pihak Wanita','Bride’s side'], groom:['Pihak Pria','Groom’s side'], both:['Bagi dua','Split 50:50'] },
+  grp:{ main:['Pos Utama','Main items'], hidden:['Biaya Tersembunyi','Hidden costs'], after:['Setelah Menikah','After the wedding'] },
+  plan:{ '':['Tanpa plan','No plan'], A:['Plan A','Plan A'], B:['Plan B','Plan B'], C:['Plan C','Plan C'] },
+  gkind:{ money:['Uang / angpao','Cash'], item:['Barang','Gift item'] },
   vstat:{ research:['Riset','Research'], short:['Shortlist','Shortlist'], dp:['DP','DP'], final:['Final','Finalized'] },
   side:{ bride:['Keluarga Wanita','Bride’s Family'], groom:['Keluarga Pria','Groom’s Family'], friends:['Teman','Friends'], work:['Rekan Kerja','Colleagues'] },
   rsvp:{ pending:['Menunggu','Pending'], yes:['Hadir','Attending'], no:['Tidak hadir','Declined'] },
@@ -374,10 +402,15 @@ const SEED_TASKS = [
   ['pack','pd','rings',{d:1},['Titipkan cincin, mahar & dokumen ke PIC','Hand rings, mahar and documents to your PIC'],['','']],
   ['enjoy','pd','heart',{d:0},['Sarapan, tarik napas, nikmati harinya','Eat breakfast, breathe, enjoy the day'],['','']]
 ];
-/* Starter budget rows: key, icon, hidden-cost flag, name */
+/* Starter budget rows: key, icon, group, name */
 const SEED_BUDGET = [
-  ['venue','venue',0,['Venue','Venue']], ['catering','food',0,['Katering','Catering']], ['decor','flower',0,['Dekorasi & Bunga','Decor & Flowers']], ['attire','dress',0,['Busana Pengantin','Wedding Attire']], ['mua','brush',0,['MUA & Hijab/Hair','MUA & Hijab/Hair']], ['photo','camera',0,['Foto & Video','Photo & Video']], ['rings','rings',0,['Cincin & Mahar','Rings & Mahar']], ['invite','mail',0,['Undangan','Invitations']], ['favors','gift',0,['Suvenir','Favours']], ['cake','cake',0,['Kue','Cake']], ['mc','music',0,['MC & Hiburan','MC & Entertainment']], ['docs','doc',0,['KUA / Catatan Sipil','KUA / Civil Registry']], ['transport','car',0,['Transport & Penginapan','Transport & Stay']],
-  ['tax','tag',1,['Pajak & Service Charge','Tax & Service Charge']], ['overtime','clock',1,['Overtime Venue / Vendor','Venue / Vendor Overtime']], ['corkage','bottle',1,['Corkage / Charge Vendor Luar','Corkage / Outside Vendor Fee']], ['crew','food',1,['Makan Kru Vendor','Vendor Crew Meals']]
+  ['engage','heart','main',['Lamaran & Seserahan','Engagement & Seserahan']], ['wo','star','main',['WO / Koordinator Hari H','Planner / Day-of Coordinator']],
+  ['venue','venue','main',['Venue','Venue']], ['catering','food','main',['Katering','Catering']], ['decor','flower','main',['Dekorasi & Bunga','Decor & Flowers']], ['attire','dress','main',['Busana Pengantin','Wedding Attire']], ['mua','brush','main',['MUA & Hijab/Hair','MUA & Hijab/Hair']], ['photo','camera','main',['Foto & Video','Photo & Video']], ['rings','rings','main',['Cincin & Mahar','Rings & Mahar']], ['invite','mail','main',['Undangan','Invitations']], ['favors','gift','main',['Suvenir','Favours']], ['cake','cake','main',['Kue','Cake']], ['mc','music','main',['MC & Hiburan','MC & Entertainment']], ['docs','doc','main',['KUA / Catatan Sipil','KUA / Civil Registry']], ['transport','car','main',['Transport & Penginapan','Transport & Stay']],
+  ['tax','tag','hidden',['Pajak & Service Charge','Tax & Service Charge']], ['overtime','clock','hidden',['Overtime Venue / Vendor','Venue / Vendor Overtime']], ['corkage','bottle','hidden',['Corkage / Charge Vendor Luar','Corkage / Outside Vendor Fee']], ['crew','food','hidden',['Makan Kru Vendor','Vendor Crew Meals']],
+  ['honeymoon','plane','after',['Bulan Madu','Honeymoon']], ['house','home','after',['Sewa / DP Rumah','Rent / House Deposit']], ['furnish','sofa','after',['Perabot & Elektronik','Furniture & Appliances']], ['moving','car','after',['Pindahan','Moving Costs']], ['postparty','guests','after',['Ngunduh Mantu / Acara Keluarga','Second Family Reception']], ['papers','doc','after',['Urus KK, KTP & Dokumen','ID & Family Documents']], ['buffer','wallet','after',['Tabungan Awal Rumah Tangga','Starter Household Savings']]
+];
+const SEED_MOMENTS = [
+  ['arrive','guests',['Tamu datang','Guest arrival']], ['procession','flower',['Kedatangan mempelai','Bridal procession']], ['akad','rings',['Akad / pemberkatan','Ceremony']], ['sungkem','heart',['Sungkeman / momen orang tua','Honouring parents']], ['entrance','star',['Kirab / grand entrance','Grand entrance']], ['dining','food',['Ramah tamah & makan','Dining and mingling']], ['cake','cake',['Potong kue / lempar bunga','Cake cutting / bouquet toss']], ['photo','camera',['Sesi foto','Photo session']], ['closing','music',['Penutup','Farewell']]
 ];
 const SEED_PICS = [
   ['usher','guests',['Penerima Tamu','Ushers'],['Buku tamu, kotak angpao, arahkan tempat duduk.','Guest book, gift box, seating.']],
@@ -416,14 +449,19 @@ const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); return true; } catch { return false; } }, del(k) { try { localStorage.removeItem(k); } catch { /* storage blocked */ } } };
 
+const SEED_LEN = 18; // the starter checklist is written for 18 months and scaled to the couple's own length
+const fit = (m, len, from) => Math.min(len, Math.max(1, Math.round(m * len / from)));
+const budgetRow = ([k, icon, grp]) => ({ id: 'b_' + k, k, icon, grp, borne: '', name: '', note: '', est: 0, deal: 0, status: 'none' });
+const momentRow = ([k, icon]) => ({ id: 'm_' + k, k, icon, name: '' });
 const freshState = lang => ({
-  app: 'vowly-planner', v: 1, lang: lang || ((navigator.language || 'id').toLowerCase().startsWith('en') ? 'en' : 'id'), cur: 'IDR',
+  app: 'vowly-planner', v: 2, lang: lang || ((navigator.language || 'id').toLowerCase().startsWith('en') ? 'en' : 'id'), cur: 'IDR',
   profile: { name: '', partner: '', date: '', place: '', concept: '', scale: '', avatar: 'hijab', photo: '', planStart: '' },
-  tasks: SEED_TASKS.map(([k, ph, icon, off]) => ({ id: 't_' + k, k, ph, icon, ...off, title: '', note: '', due: '', done: false })),
-  budget: { cap: 0, pct: 10, items: SEED_BUDGET.map(([k, icon, hid]) => ({ id: 'b_' + k, k, icon, hidden: !!hid, name: '', note: '', est: 0, deal: 0, status: 'none' })) },
+  plan: { len: 12, b: 8, c: 4, mode: 'month' },
+  tasks: SEED_TASKS.map(([k, , icon, off]) => ({ id: 't_' + k, k, icon, ...off, ...(off.m ? { m: fit(off.m, 12, SEED_LEN) } : {}), title: '', note: '', due: '', done: false })),
+  budget: { cap: 0, capAfter: 0, pct: 10, items: SEED_BUDGET.map(budgetRow) },
   tx: [], pays: [], vendors: [],
   pics: SEED_PICS.map(([k, icon]) => ({ id: 'p_' + k, k, icon, role: '', name: '', phone: '', note: '' })),
-  guests: [], notes: []
+  guests: [], gifts: [], notes: [], moments: SEED_MOMENTS.map(momentRow), songs: []
 });
 
 /* Rebuild a clean state from anything untrusted (storage, imported file). */
@@ -440,19 +478,41 @@ function normalise(raw) {
   });
   const seedKey = (x, seeds) => (seeds.some(r => r[0] === x.k) ? x.k : '');
   const icon = (x, def) => one(x.icon, ICON, def);
-  const p = raw.profile || {};
+  const p = raw.profile || {}, old = !(raw.v >= 2);
+  /* v1 → v2: keep the 18-month plan people already had, and add the new budget rows */
+  const len = old ? 18 : Math.min(36, Math.max(3, n(raw.plan?.len) || 12)), b = old ? 11 : Math.min(len - 1, Math.max(2, n(raw.plan?.b) || 8)), c = old ? 5 : Math.min(b - 1, Math.max(1, n(raw.plan?.c) || 4));
+  const when = x => (x.m ? { m: Math.max(1, n(x.m, 60)) } : x.d !== undefined && x.d !== null ? { d: n(x.d, 400) } : { p1: { m: 12 }, p2: { m: 6 }, p3: { m: 1 } }[x.ph] || { d: 0 });
+  const items = list(raw.budget.items, x => ({ k: seedKey(x, SEED_BUDGET), icon: icon(x, 'tag'), grp: one(x.grp, OPT.grp, x.hidden ? 'hidden' : 'main'), borne: one(x.borne, OPT.borne, ''), name: s(x.name), note: s(x.note, 3000), est: n(x.est), deal: n(x.deal), status: one(x.status, OPT.pay, 'none') }));
+  if (old) SEED_BUDGET.filter(r => ['engage', 'wo'].includes(r[0]) || r[2] === 'after').forEach(r => { if (!items.some(x => x.id === 'b_' + r[0])) items.push(budgetRow(r)); });
   return {
-    app: 'vowly-planner', v: 1, lang: raw.lang === 'en' ? 'en' : 'id', cur: one(raw.cur, OPT.cur, 'IDR'),
+    app: 'vowly-planner', v: 2, plan: { len, b, c, mode: raw.plan?.mode === 'phase' ? 'phase' : 'month' }, lang: raw.lang === 'en' ? 'en' : 'id', cur: one(raw.cur, OPT.cur, 'IDR'),
     profile: { name: s(p.name, 60), partner: s(p.partner, 60), date: d(p.date), place: s(p.place, 120), concept: s(p.concept, 120), scale: one(p.scale, OPT.scale, ''), avatar: one(p.avatar, AVATARS, 'hijab'), photo: /^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(p.photo || '') ? p.photo : '', planStart: d(p.planStart) },
-    tasks: list(raw.tasks, x => ({ k: seedKey(x, SEED_TASKS), ph: one(x.ph, OPT.phase, 'p1'), icon: icon(x, 'heart'), ...(x.m ? { m: n(x.m, 60) } : x.d !== undefined ? { d: n(x.d, 400) } : {}), title: s(x.title), note: s(x.note, 3000), noteSet: !!x.noteSet, due: d(x.due), done: !!x.done })),
-    budget: { cap: n(raw.budget.cap), pct: Math.min(n(raw.budget.pct ?? 10), 100), items: list(raw.budget.items, x => ({ k: seedKey(x, SEED_BUDGET), icon: icon(x, 'tag'), hidden: !!x.hidden, name: s(x.name), note: s(x.note, 3000), est: n(x.est), deal: n(x.deal), status: one(x.status, OPT.pay, 'none') })) },
+    tasks: list(raw.tasks, x => ({ k: seedKey(x, SEED_TASKS), icon: icon(x, 'heart'), ...when(x), own: !!x.own, title: s(x.title), note: s(x.note, 3000), noteSet: !!x.noteSet, due: d(x.due), done: !!x.done })),
+    budget: { cap: n(raw.budget.cap), capAfter: n(raw.budget.capAfter), pct: Math.min(n(raw.budget.pct ?? 10), 100), items },
     tx: list(raw.tx, x => ({ date: d(x.date) || iso(new Date()), type: x.type === 'in' ? 'in' : 'out', cat: s(x.cat, 60), amt: n(x.amt), by: s(x.by), link: url(x.link), note: s(x.note, 1000) })),
     pays: list(raw.pays, x => ({ title: s(x.title), cat: s(x.cat, 60), kind: one(x.kind, OPT.kind, 'inst'), amt: n(x.amt), due: d(x.due) || iso(new Date()), paid: !!x.paid, txId: s(x.txId, 60) })),
-    vendors: list(raw.vendors, x => ({ name: s(x.name), cat: s(x.cat, 60), contact: s(x.contact), quote: n(x.quote), link: url(x.link), status: one(x.status, OPT.vstat, 'research'), note: s(x.note, 3000) })),
+    vendors: list(raw.vendors, x => ({ name: s(x.name), cat: s(x.cat, 60), contact: s(x.contact), quote: n(x.quote), link: url(x.link), plan: one(x.plan, OPT.plan, ''), status: one(x.status, OPT.vstat, 'research'), note: s(x.note, 3000) })),
     pics: list(raw.pics, x => ({ k: seedKey(x, SEED_PICS), icon: icon(x, 'guests'), role: s(x.role), name: s(x.name), phone: s(x.phone), note: s(x.note, 3000), noteSet: !!x.noteSet })),
     guests: list(raw.guests, x => ({ name: s(x.name), side: one(x.side, OPT.side, 'friends'), inv: n(x.inv, 9999) || 1, per: n(x.per, 999) || 1, pax: n(x.pax, 99999), rsvp: one(x.rsvp, OPT.rsvp, 'pending'), note: s(x.note, 1000) })),
-    notes: list(raw.notes, x => ({ type: one(x.type, OPT.ntype, 'other'), title: s(x.title), body: s(x.body, 8000), link: url(x.link), pin: !!x.pin, at: d(x.at) || iso(new Date()) }))
+    gifts: list(raw.gifts, x => ({ name: s(x.name), kind: one(x.kind, OPT.gkind, 'money'), amt: n(x.amt), gift: s(x.gift), side: one(x.side, OPT.side, 'friends'), date: d(x.date), thanks: !!x.thanks, note: s(x.note, 1000) })),
+    moments: Array.isArray(raw.moments) ? list(raw.moments, x => ({ k: seedKey(x, SEED_MOMENTS), icon: icon(x, 'music'), name: s(x.name) })) : SEED_MOMENTS.map(momentRow),
+    songs: list(raw.songs, x => ({ mom: s(x.mom, 60), title: s(x.title), artist: s(x.artist), link: url(x.link) })),
+    notes: list(raw.notes, x => ({ imgs: (Array.isArray(x.imgs) ? x.imgs : []).map(i => s(i, 60).replace(/[^\w-]/g, '')).filter(Boolean).slice(0, MAX_IMG), type: one(x.type, OPT.ntype, 'other'), title: s(x.title), body: s(x.body, 8000), link: url(x.link), pin: !!x.pin, at: d(x.at) || iso(new Date()) }))
   };
+}
+/* Images live in IndexedDB (localStorage only holds ~5 MB); notes keep their ids. */
+const MAX_IMG = 8, IMG_RE = /^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/;
+const pics = {
+  urls: new Map(), db: null,
+  open() { return this.db ||= new Promise((ok, no) => { const r = indexedDB.open('vowly_images', 1); r.onupgradeneeded = () => r.result.createObjectStore('img', { keyPath: 'id' }); r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error); }); },
+  async run(mode, fn) { const db = await this.open(); return new Promise((ok, no) => { const tx = db.transaction('img', mode), r = fn(tx.objectStore('img')); tx.oncomplete = () => ok(r?.result); tx.onerror = tx.onabort = () => no(tx.error); }); },
+  async put(id, data) { await this.run('readwrite', s => s.put({ id, data, at: Date.now() })); this.urls.set(id, data); },
+  async load() { const used = new Set(st.notes.flatMap(x => x.imgs)), all = await this.run('readonly', s => s.getAll()); const stale = []; all.forEach(x => (used.has(x.id) ? this.urls.set(x.id, x.data) : Date.now() - x.at > 864e5 && stale.push(x.id))); if (stale.length) await this.run('readwrite', s => { stale.forEach(i => s.delete(i)); }); },
+  async clear() { this.urls.clear(); await this.run('readwrite', s => s.clear()); }
+};
+async function shrink(file, max = 1400) {
+  const u = URL.createObjectURL(file);
+  try { const img = new Image(); img.src = u; await img.decode(); const k = Math.min(1, max / Math.max(img.naturalWidth, img.naturalHeight)), c = document.createElement('canvas'); c.width = Math.max(1, Math.round(img.naturalWidth * k)); c.height = Math.max(1, Math.round(img.naturalHeight * k)); const g = c.getContext('2d'); g.fillStyle = '#FFFFFF'; g.fillRect(0, 0, c.width, c.height); g.drawImage(img, 0, 0, c.width, c.height); return c.toDataURL('image/jpeg', .82); } finally { URL.revokeObjectURL(u); }
 }
 const loadState = () => { try { return normalise(JSON.parse(store.get(KEY))); } catch { return null; } };
 const save = () => { if (!store.set(KEY, JSON.stringify(st))) toast(t('tStorage')); };
@@ -467,7 +527,7 @@ const minusDays = (x, n) => { const d = parseDate(x); d.setDate(d.getDate() - n)
 function cleanUrl(u) { u = (u || '').trim(); if (!u) return ''; if (!/^[a-z][a-z\d+.-]*:/i.test(u)) u = 'https://' + u; try { const p = new URL(u); return /^https?:$/.test(p.protocol) ? p.href : ''; } catch { return ''; } }
 
 let st = loadState() || freshState();
-const ui = { view: 'home', taskF: 'all', taskP: 'all', bud: 'sum', txF: 'all', ven: 'vendor', venF: 'all', side: 'all', rsvp: 'all', q: '', noteF: 'all' };
+const ui = { scope: 'wed', vq: '', vcat: 'all', vplan: 'all', gtab: 'guest', giftF: 'all', ntab: 'note', view: 'home', taskF: 'all', taskP: 'all', bud: 'sum', txF: 'all', ven: 'vendor', venF: 'all', side: 'all', rsvp: 'all', q: '', noteF: 'all' };
 const L = () => (st.lang === 'en' ? 1 : 0);
 const loc = () => (st.lang === 'en' ? 'en-GB' : 'id-ID');
 const t = (k, v = {}) => (COPY[k]?.[L()] ?? k).replace(/\{(\w+)\}/g, (_, x) => v[x] ?? '');
@@ -491,19 +551,32 @@ const taskDue = x => x.due || (st.profile.date ? (x.m ? minusMonths(st.profile.d
 /* A computed date that had already passed when the couple set their wedding date isn't "late" — it's something to catch up on. */
 const isCatchUp = x => !x.due && !!taskDue(x) && taskDue(x) < (st.profile.planStart || '') ;
 const taskState = x => { const due = taskDue(x); return x.done ? 'done' : !due ? 'none' : isCatchUp(x) ? 'catch' : due < today() ? 'late' : 'ok'; };
-const sortTasks = l => [...l].sort((a, b) => (taskDue(a) || '9').localeCompare(taskDue(b) || '9') || PHASES.indexOf(a.ph) - PHASES.indexOf(b.ph));
+const ahead = x => (x.m ? x.m * 30 : x.d || 0);
+const sortTasks = l => [...l].sort((a, b) => (taskDue(a) || '9').localeCompare(taskDue(b) || '9') || ahead(b) - ahead(a));
 const daysLeft = () => (st.profile.date ? dayDiff(today(), st.profile.date) : null);
-const currentPhase = () => { const w = st.profile.date; if (!w) return ''; const n = today(); return n < minusMonths(w, 11) ? 'p1' : n < minusMonths(w, 5) ? 'p2' : n < minusDays(w, 7) ? 'p3' : 'pd'; };
-const phaseFor = due => { const w = st.profile.date; return due < minusMonths(w, 11) ? 'p1' : due < minusMonths(w, 5) ? 'p2' : due < minusDays(w, 7) ? 'p3' : 'pd'; };
+/* Which "H-n month" a date belongs to; 0 is the final week and the day itself. */
+const bucket = due => { const w = st.profile.date; if (dayDiff(due, w) <= 7) return 0; let n = 1; while (n < 60 && minusMonths(w, n) > due) n++; return n; };
+const monthOf = x => (x.due && st.profile.date ? bucket(x.due) : x.m || 0);
+const phaseOf = n => (n === 0 ? 'pd' : n > st.plan.b ? 'p1' : n > st.plan.c ? 'p2' : 'p3');
+const nowMonth = () => (st.profile.date ? Math.min(bucket(today()), st.plan.len) : null);
+const byMonth = () => st.plan.mode === 'month';
+const groupKey = n => (byMonth() ? 'm' + n : phaseOf(n));
+const groupKeys = () => (byMonth() ? Array.from({ length: Math.max(st.plan.len, ...st.tasks.map(monthOf)) + 1 }, (_, i, a) => 'm' + i).reverse() : PHASES);
+const groupName = k => { const { len, b, c } = st.plan, r = (x, y) => (x === y ? 'H-' + x : `H-${x} ${L() ? 'to' : 's/d'} H-${y}`); return k === 'm0' || k === 'pd' ? t('lastWeek') : k[0] === 'm' ? 'H-' + k.slice(1) : { p1: r(len, b + 1), p2: r(b, c + 1), p3: r(c, 1) }[k]; };
+const groupDates = k => { const w = st.profile.date, { len, b, c } = st.plan; if (!w) return ''; if (k === 'm0' || k === 'pd') return `${fmt(minusDays(w, 7))} – ${fmt(w)}`; if (k[0] === 'm') return fmtMonth(minusMonths(w, +k.slice(1))); const [x, y] = { p1: [len, b + 1], p2: [b, c + 1], p3: [c, 1] }[k]; return `${fmtMonth(minusMonths(w, x))} – ${fmtMonth(minusMonths(w, y))}`; };
 const sum = (l, f) => l.reduce((a, x) => a + f(x), 0);
 const paidOf = id => sum(st.tx.filter(x => x.type === 'out' && x.cat === id), x => x.amt);
 const basis = x => x.deal || x.est;
-const totals = () => {
-  const it = st.budget.items, dealt = it.filter(x => x.deal && x.est);
-  const paid = sum(st.tx.filter(x => x.type === 'out'), x => x.amt), income = sum(st.tx.filter(x => x.type === 'in'), x => x.amt);
-  const uncat = sum(st.tx.filter(x => x.type === 'out' && !bud(x.cat)), x => x.amt);
-  return { est: sum(it, x => x.est), deal: sum(it, x => x.deal), vari: sum(dealt, x => x.est - x.deal), hasVari: dealt.length > 0, paid, income, uncat, bal: income - paid, remain: sum(it, x => Math.max(0, basis(x) - paidOf(x.id))), plan: sum(it, basis) + uncat, emer: Math.round(st.budget.cap * st.budget.pct / 100) };
+const giftMoney = () => sum(st.gifts.filter(x => x.kind === 'money'), x => x.amt);
+/* scope 'wed' = main + hidden rows, 'after' = after-wedding rows; income and balance always cover everything */
+const totals = (scope = 'wed') => {
+  const it = st.budget.items.filter(x => (x.grp === 'after') === (scope === 'after')), dealt = it.filter(x => x.deal && x.est), out = st.tx.filter(x => x.type === 'out'), ids = new Set(it.map(x => x.id));
+  const spent = sum(out, x => x.amt), income = sum(st.tx.filter(x => x.type === 'in'), x => x.amt) + giftMoney();
+  const uncat = scope === 'wed' ? sum(out.filter(x => !bud(x.cat)), x => x.amt) : 0, paid = sum(out.filter(x => ids.has(x.cat)), x => x.amt) + uncat, cap = scope === 'wed' ? st.budget.cap : st.budget.capAfter;
+  const side = k => sum(it.filter(x => x.borne === k), basis), both = side('both');
+  return { it, cap, est: sum(it, x => x.est), deal: sum(it, x => x.deal), vari: sum(dealt, x => x.est - x.deal), hasVari: dealt.length > 0, paid, spent, income, uncat, bal: income - spent, remain: sum(it, x => Math.max(0, basis(x) - paidOf(x.id))), plan: sum(it, basis) + uncat, emer: scope === 'wed' ? Math.round(cap * st.budget.pct / 100) : 0, both, bride: side('bride') + both / 2, groom: side('groom') + both / 2, open: side('') };
 };
+const momName = x => x.name || seedOf(SEED_MOMENTS, x.k)?.[2][L()] || '';
 const paxOf = g => g.pax || g.inv * g.per;
 const displayName = () => [st.profile.name, st.profile.partner].map(x => x.trim()).filter(Boolean).join(' & ') || t('defName');
 
@@ -511,7 +584,7 @@ const displayName = () => [st.profile.name, st.profile.partner].map(x => x.trim(
    4. VIEWS — each returns an HTML string
    ============================================================ */
 const H = { heart: `<svg class="h-heart" viewBox="0 0 24 24" aria-hidden="true">${ICON.heart}</svg>` };
-const pageHead = (k, sub, btn = '') => `<div class="page-head"><div><h1>${t(k)}</h1><p>${t(sub)}</p></div>${btn ? `<div class="head-btns">${btn}</div>` : ''}</div>`;
+const pageHead = (k, sub, btn = '', v) => `<div class="page-head"><div><h1>${t(k)}</h1><p>${t(sub, v)}</p></div>${btn ? `<div class="head-btns">${btn}</div>` : ''}</div>`;
 const btn = (act, label, cls = 'primary', icon = 'plus', data = '') => `<button type="button" class="btn ${cls}" data-act="${act}" ${data}>${icon ? ic(icon) : ''}<span>${label}</span></button>`;
 const pill = (act, val, label, on, extra = '') => `<button type="button" class="pill${on ? ' on' : ''}" data-act="${act}" data-id="${val}" aria-pressed="${on}">${label}${extra}</button>`;
 const empty = (msg, cta = '') => `<div class="empty"><div class="empty-art">${BOUQUET}</div><p>${msg}</p>${cta}</div>`;
@@ -528,6 +601,10 @@ const dueLabel = x => {
   const p = (k, n) => t(k + (n === 1 ? '1' : ''), { x: n });
   return `<span class="due">${x.m ? p('mBefore', x.m) : x.d === 0 ? t('dDay') : x.d ? p('dBefore', x.d) : ''}</span>`;
 };
+
+const tabs2 = (act, cur, l) => `<div class="pills seg2" role="group">${l.map(([v, k]) => pill(act, v, t(k), cur === v)).join('')}</div>`;
+const searchBox = (id, v, k) => `<label class="search">${ic('search')}<input id="${id}" type="search" data-in="${id}" value="${esc(v)}" placeholder="${t(k)}" aria-label="${t(k)}"></label>`;
+const thumbs = (x, cls) => { const l = x.imgs.filter(i => pics.urls.has(i)); return l.length ? `<div class="${cls} n${Math.min(l.length, 3)}">${l.map((i, n) => `<button type="button" data-act="viewImg" data-id="${i}" data-k="${x.id}" aria-label="${t('viewImg', { x: n + 1, y: l.length })}"><img src="${pics.urls.get(i)}" alt="" loading="lazy"></button>`).join('')}</div>` : ''; };
 
 const V = {
   home() {
@@ -553,19 +630,19 @@ const V = {
   },
 
   timeline() {
-    const all = st.tasks, done = all.filter(x => x.done).length, pct = all.length ? Math.round(done / all.length * 100) : 0, R = 46, C = 2 * Math.PI * R, now = currentPhase(), w = st.profile.date;
-    const range = { p1: [18, 12], p2: [11, 6], p3: [5, 1] };
-    const shown = all.filter(x => (ui.taskF === 'all' || (ui.taskF === 'done') === x.done) && (ui.taskP === 'all' || x.ph === ui.taskP));
-    const groups = PHASES.map(ph => [ph, sortTasks(shown.filter(x => x.ph === ph))]).filter(g => g[1].length);
-    return `${pageHead('timeline', 'tlSub', btn('newTask', t('addTask')))}
+    const all = st.tasks, done = all.filter(x => x.done).length, pct = all.length ? Math.round(done / all.length * 100) : 0, R = 46, C = 2 * Math.PI * R, nm = nowMonth(), now = nm === null ? '' : groupKey(nm), keys = groupKeys(), keyOf = x => groupKey(monthOf(x));
+    const shown = all.filter(x => (ui.taskF === 'all' || (ui.taskF === 'done') === x.done) && (ui.taskP === 'all' || keyOf(x) === ui.taskP));
+    const groups = keys.map(ph => [ph, sortTasks(shown.filter(x => keyOf(x) === ph))]).filter(g => g[1].length);
+    return `${pageHead('timeline', 'tlSub', btn('editPlan', t('planEdit'), 'ghost', 'settings') + btn('newTask', t('addTask')), { x: st.plan.len })}
       <section class="card ring-card"><div class="ring" role="img" aria-label="${pct}%"><svg viewBox="0 0 110 110"><circle cx="55" cy="55" r="${R}"/><circle class="v" cx="55" cy="55" r="${R}" stroke-dasharray="${C * pct / 100} ${C}"${pct ? '' : ' style="opacity:0"'}/></svg><b>${pct}%</b></div>
         <div><h2>${t('ring')}</h2><p>${t('ringSub', { a: done, b: all.length })} ${H.heart}</p></div><div class="ring-art">${art(st.profile.avatar)}</div></section>
       <div class="pills seg3" role="group" aria-label="${t('status')}">${[['all', 'all'], ['todo', 'todo'], ['done', 'done']].map(([v, l]) => pill('taskF', v, t(l), ui.taskF === v)).join('')}</div>
-      <div class="phases" role="group" aria-label="${t('phase')}">${['all', ...PHASES].map(ph => {
-        const l = ph === 'all' ? all : all.filter(x => x.ph === ph), dn = l.filter(x => x.done).length;
-        return `<button type="button" class="phase${ui.taskP === ph ? ' on' : ''}" data-act="taskP" data-id="${ph}" aria-pressed="${ui.taskP === ph}"><span>${ph === 'all' ? t('allPhase') : o('phase', ph)}${ph === now ? `<em>${t('phaseNow')}</em>` : ''}</span><i><u style="width:${l.length ? dn / l.length * 100 : 0}%"></u></i><small>${dn}/${l.length}</small></button>`;
+      <div class="view-by"><div class="lang">${[['month', 'byMonth'], ['phase', 'byPhase']].map(([v, k]) => `<button type="button" data-act="planMode" data-id="${v}" aria-pressed="${st.plan.mode === v}">${t(k)}</button>`).join('')}</div></div>
+      <div class="phases${byMonth() ? ' months' : ''}" role="group" aria-label="${t('when')}">${['all', ...keys].map(ph => {
+        const l = ph === 'all' ? all : all.filter(x => keyOf(x) === ph), dn = l.filter(x => x.done).length;
+        return `<button type="button" class="phase${ui.taskP === ph ? ' on' : ''}" data-act="taskP" data-id="${ph}" aria-pressed="${ui.taskP === ph}"><span>${ph === 'all' ? t('allPhase') : groupName(ph)}${ph === now ? `<em>${t('phaseNow')}</em>` : ''}</span><i><u style="width:${l.length ? dn / l.length * 100 : 0}%"></u></i><small>${dn}/${l.length}</small></button>`;
       }).join('')}</div>
-      ${groups.length ? groups.map(([ph, l]) => `<section class="group"><div class="sec-head"><h2>${o('phase', ph)} <span>${o('phaseName', ph)}</span></h2>${w ? `<small>${ph === 'pd' ? `${fmt(minusDays(w, 7))} – ${fmt(w)}` : `${fmtMonth(minusMonths(w, range[ph][0]))} – ${fmtMonth(minusMonths(w, range[ph][1]))}`}</small>` : ''}</div>
+      ${groups.length ? groups.map(([ph, l]) => `<section class="group"><div class="sec-head"><h2><b class="nw">${groupName(ph)}</b> <span>${byMonth() ? groupDates(ph) : o('phaseName', ph)}</span></h2>${byMonth() ? '' : `<small>${groupDates(ph)}</small>`}<button type="button" class="icon-btn add-here" data-act="newTask" data-id="${ph}" aria-label="${t('addHere', { x: groupName(ph) })}" title="${t('addHere', { x: groupName(ph) })}">${ic('plus')}</button></div>
         <div class="card list">${l.map(x => `<div class="task${x.done ? ' is-done' : ''}">${checkBtn('toggleTask', x, x.done, taskTitle(x))}<button type="button" class="row-main" data-act="editTask" data-id="${x.id}"><b>${esc(taskTitle(x))}</b>${taskNote(x) ? `<small>${esc(taskNote(x))}</small>` : ''}</button>${dueLabel(x)}<button type="button" class="icon-btn" data-act="editTask" data-id="${x.id}" data-k="e" aria-label="${esc(t('edit') + ': ' + taskTitle(x))}">${ic('edit')}</button></div>`).join('')}</div></section>`).join('')
       : `<div class="card">${empty(t(ui.taskF === 'todo' ? 'emptyTodo' : ui.taskF === 'done' ? 'emptyDone' : 'emptyAll'))}</div>`}`;
   },
@@ -578,19 +655,26 @@ const V = {
   vendors() {
     const isV = ui.ven === 'vendor', tabs = `<div class="pills seg2" role="group" aria-label="${t('vendors')}">${pill('venTab', 'vendor', t('tabVendor'), isV)}${pill('venTab', 'pic', t('tabPic'), !isV)}</div>`;
     if (!isV) return `${pageHead('vendors', 'vdSub', btn('newPic', t('addPic')))}${tabs}<p class="lede">${t('picSub')}</p><div class="cards">${st.pics.map(x => `<article class="card item"><div class="item-top"><span class="tile">${ic(x.icon)}</span><div><h3>${esc(picRole(x))}</h3>${x.name ? `<p class="strong">${esc(x.name)}</p>` : `<p class="muted">${t('unassigned')}</p>`}</div><button type="button" class="icon-btn" data-act="editPic" data-id="${x.id}" data-k="e" aria-label="${esc(t('edit') + ': ' + picRole(x))}">${ic('edit')}</button></div>${picNote(x) ? `<p class="body">${esc(picNote(x))}</p>` : ''}<div class="chips">${x.name ? contactChip(x.phone) : btn('editPic', t('assign'), 'ghost sm', 'plus', `data-id="${x.id}"`)}</div></article>`).join('')}</div>`;
-    const l = st.vendors.filter(x => ui.venF === 'all' || x.status === ui.venF);
+    const q = ui.vq.trim().toLowerCase(), filtered = q || ui.venF !== 'all' || ui.vcat !== 'all' || ui.vplan !== 'all', cats = [...st.budget.items.map(x => x.id), ''], catOf = x => (bud(x.cat) ? x.cat : '');
+    const l = st.vendors.filter(x => (ui.venF === 'all' || x.status === ui.venF) && (ui.vcat === 'all' || catOf(x) === ui.vcat) && (ui.vplan === 'all' || x.plan === ui.vplan) && (!q || [x.name, x.contact, x.note, catName(x.cat)].join(' ').toLowerCase().includes(q)));
+    const groups = cats.map(c => [c, l.filter(x => catOf(x) === c).sort((a, b) => (a.plan || 'Z').localeCompare(b.plan || 'Z') || a.name.localeCompare(b.name))]).filter(g => g[1].length);
+    const bare = st.budget.items.filter(c => c.grp === 'main' && !st.vendors.some(x => x.cat === c.id));
+    const bareBox = bare.length && !filtered ? `<section class="ideas${st.vendors.length ? ' after' : ''}"><h2>${t('noCand')}</h2><div>${bare.map(c => `<button type="button" class="chip" data-act="newVendor" data-id="${c.id}" aria-label="${esc(t('addTo', { x: budName(c) }))}">${ic('plus')}${esc(budName(c))}</button>`).join('')}</div></section>` : '';
     return `${pageHead('vendors', 'vdSub', btn('newVendor', t('addVendor')))}${tabs}
-      ${st.vendors.length ? `<div class="pills" role="group" aria-label="${t('status')}">${['all', ...Object.keys(OPT.vstat)].map(v => pill('venF', v, v === 'all' ? t('all') : o('vstat', v), ui.venF === v, ` <small>${v === 'all' ? st.vendors.length : st.vendors.filter(x => x.status === v).length}</small>`)).join('')}</div>` : ''}
-      ${l.length ? `<div class="cards">${l.map(x => { const b = bud(x.cat); return `<article class="card item"><div class="item-top"><span class="tile">${ic(catIcon(x.cat))}</span><div><h3>${esc(x.name)}</h3><p class="muted">${esc(catName(x.cat))}</p></div><button type="button" class="icon-btn" data-act="editVendor" data-id="${x.id}" data-k="e" aria-label="${esc(t('edit') + ': ' + x.name)}">${ic('edit')}</button></div>
-        <div class="item-mid"><select class="status" data-ch="vendorStatus" data-id="${x.id}" aria-label="${esc(t('status') + ': ' + x.name)}">${selOpts('vstat', x.status)}</select>${x.quote ? `<b class="num">${money(x.quote)}</b>` : ''}</div>
-        ${x.note ? `<p class="body">${esc(x.note)}</p>` : ''}<div class="chips">${contactChip(x.contact)}${linkBtn(x.link, t('contractShort'))}${x.quote && b ? (b.deal === x.quote ? `<span class="chip still">${ic('tick')}${t('isDeal')}</span>` : `<button type="button" class="chip" data-act="useDeal" data-id="${x.id}">${ic('wallet')}${t('useDeal')}</button>`) : ''}</div></article>`; }).join('')}</div>`
-      : `<div class="card">${empty(t(st.vendors.length ? 'emptyFilter' : 'emptyVendor'), st.vendors.length ? '' : btn('newVendor', t('addVendor'), 'ghost'))}</div>`}`;
+      ${st.vendors.length ? `<div class="tools wrap">${searchBox('venQ', ui.vq, 'vSearch')}<select data-ch="venCat" id="venCat" aria-label="${t('category')}"><option value="all">${t('allCat')}</option>${cats.filter(c => st.vendors.some(x => catOf(x) === c)).map(c => `<option value="${c}"${ui.vcat === c ? ' selected' : ''}>${esc(catName(c))}</option>`).join('')}</select><select data-ch="venPlan" id="venPlan" aria-label="Plan"><option value="all">${t('allPlan')}</option>${selOpts('plan', ui.vplan)}</select></div>
+      <div class="pills" role="group" aria-label="${t('status')}">${['all', ...Object.keys(OPT.vstat)].map(v => pill('venF', v, v === 'all' ? t('all') : o('vstat', v), ui.venF === v, ` <small>${v === 'all' ? st.vendors.length : st.vendors.filter(x => x.status === v).length}</small>`)).join('')}</div>` : ''}
+      ${st.vendors.length ? '' : bareBox}${groups.length ? groups.map(([c, rows]) => `<section><div class="sec-head"><h2>${esc(catName(c))} <span>${t(rows.length === 1 ? 'vCount1' : 'vCount', { x: rows.length })}</span></h2><button type="button" class="icon-btn add-here" data-act="newVendor" data-id="${c}" aria-label="${esc(t('addTo', { x: catName(c) }))}" title="${esc(t('addTo', { x: catName(c) }))}">${ic('plus')}</button></div>
+        <div class="card list">${rows.map(x => { const b = bud(x.cat), nm = esc(x.name); return `<div class="vrow"><select class="status plan p-${x.plan || 'none'}" data-ch="vendorPlan" data-id="${x.id}" aria-label="Plan: ${nm}">${selOpts('plan', x.plan)}</select><button type="button" class="row-main" data-act="editVendor" data-id="${x.id}"><b>${nm}</b>${x.note ? `<small>${esc(x.note)}</small>` : ''}</button><b class="num vprice">${x.quote ? money(x.quote) : '<span class="dash">–</span>'}</b>
+          <select class="status" data-ch="vendorStatus" data-id="${x.id}" aria-label="${t('status')}: ${nm}">${selOpts('vstat', x.status)}</select><div class="chips">${contactChip(x.contact)}${linkBtn(x.link, t('contractShort'))}${x.quote && b ? (b.deal === x.quote ? `<span class="chip still">${ic('tick')}${t('isDeal')}</span>` : `<button type="button" class="chip" data-act="useDeal" data-id="${x.id}">${ic('wallet')}${t('useDeal')}</button>`) : ''}</div><button type="button" class="icon-btn" data-act="editVendor" data-id="${x.id}" data-k="e" aria-label="${t('edit')}: ${nm}">${ic('edit')}</button></div>`; }).join('')}</div></section>`).join('')
+      : `<div class="card">${empty(t(st.vendors.length ? 'emptyFilter' : 'emptyVendor'))}</div>`}${st.vendors.length ? bareBox : ''}`;
   },
 
   guests() {
+    const gt = tabs2('gtab', ui.gtab, [['guest', 'tabGuest'], ['gift', 'tabGift']]);
+    if (ui.gtab === 'gift') return giftView(gt);
     const g = st.guests, by = r => g.filter(x => x.rsvp === r), px = l => sum(l, paxOf), iv = l => sum(l, x => x.inv), coming = g.filter(x => x.rsvp !== 'no');
     const q = ui.q.trim().toLowerCase(), l = g.filter(x => (ui.side === 'all' || x.side === ui.side) && (ui.rsvp === 'all' || x.rsvp === ui.rsvp) && (!q || (x.name + ' ' + x.note).toLowerCase().includes(q))).sort((a, b) => a.name.localeCompare(b.name));
-    return `${pageHead('guests', 'gsSub', btn('newMany', t('addMany'), 'ghost') + btn('newGuest', t('addGuest')))}
+    return `${pageHead('guests', 'gsSub', btn('newMany', t('addMany'), 'ghost') + btn('newGuest', t('addGuest')))}${gt}
       <section class="card stats five">${[['inv', iv(g)], ['tpax', px(g)], ['att', px(by('yes')), 1], ['pend', px(by('pending')), 1], ['decl', px(by('no')), 1]].map(([k, v, p]) => `<div><span>${t(k)}</span><b>${num(v)}${p ? ' <small>pax</small>' : ''}</b></div>`).join('')}</section>
       ${g.length ? `<p class="lede">${t('cater', { a: `<b>${num(px(coming))}</b>`, b: `<b>${num(iv(coming))}</b>` })}</p>
       <div class="tools"><label class="search">${ic('search')}<input id="guestQ" type="search" data-in="guestQ" value="${esc(ui.q)}" placeholder="${t('search')}" aria-label="${t('search')}"></label></div>
@@ -600,12 +684,14 @@ const V = {
   },
 
   notes() {
+    const nt = tabs2('ntab', ui.ntab, [['note', 'tabNote'], ['song', 'tabSong']]);
+    if (ui.ntab === 'song') return songView(nt);
     const l = st.notes.filter(x => ui.noteF === 'all' || x.type === ui.noteF).sort((a, b) => b.pin - a.pin || b.at.localeCompare(a.at));
     const nIc = { mood: 'image', color: 'flower', dress: 'dress', meet: 'talk', other: 'star' };
-    return `${pageHead('notes', 'ntSub', btn('newNote', t('addNote')))}
+    return `${pageHead('notes', 'ntSub', btn('newNote', t('addNote')))}${nt}
       <section class="ideas"><h2>${t('ideas')}</h2><div>${IDEAS.map(([n, q]) => `<a class="chip" target="_blank" rel="noopener noreferrer" href="https://www.pinterest.com/search/pins/?q=${encodeURIComponent(q)}">${n[L()]}${ic('arrow', 'up')}</a>`).join('')}</div></section>
       <div class="pills" role="group" aria-label="${t('category')}">${['all', ...Object.keys(OPT.ntype)].map(v => pill('noteF', v, v === 'all' ? t('all') : o('ntype', v), ui.noteF === v)).join('')}</div>
-      ${l.length ? `<div class="notes">${l.map(x => { const sw = [...new Set((x.title + ' ' + x.body).match(/#[0-9a-f]{6}\b/gi) || [])].slice(0, 8); return `<article class="note n-${x.type}"><div class="note-top"><span>${ic(nIc[x.type])}${o('ntype', x.type)}</span>${x.pin ? ic('pin') : ''}<button type="button" class="icon-btn" data-act="editNote" data-id="${x.id}" data-k="e" aria-label="${esc(t('edit') + ': ' + x.title)}">${ic('edit')}</button></div><h3>${esc(x.title)}</h3>${sw.length ? `<div class="swatches">${sw.map(c => `<i style="background:${c}" title="${c}"></i>`).join('')}</div>` : ''}${x.body ? `<p>${esc(x.body)}</p>` : ''}<div class="chips">${x.link ? linkBtn(x.link, esc(new URL(x.link).hostname.replace(/^www\./, ''))) : ''}<small>${fmt(x.at)}</small></div></article>`; }).join('')}</div>`
+      ${l.length ? `<div class="notes">${l.map(x => { const sw = [...new Set((x.title + ' ' + x.body).match(/#[0-9a-f]{6}\b/gi) || [])].slice(0, 8); return `<article class="note n-${x.type}"><div class="note-top"><span>${ic(nIc[x.type])}${o('ntype', x.type)}</span>${x.pin ? ic('pin') : ''}<button type="button" class="icon-btn" data-act="editNote" data-id="${x.id}" data-k="e" aria-label="${esc(t('edit') + ': ' + x.title)}">${ic('edit')}</button></div><h3>${esc(x.title)}</h3>${thumbs(x, 'shots')}${sw.length ? `<div class="swatches">${sw.map(c => `<i style="background:${c}" title="${c}"></i>`).join('')}</div>` : ''}${x.body ? `<p>${esc(x.body)}</p>` : ''}<div class="chips">${x.link ? linkBtn(x.link, esc(new URL(x.link).hostname.replace(/^www\./, ''))) : ''}<small>${fmt(x.at)}</small></div></article>`; }).join('')}</div>`
       : `<div class="card">${empty(t(st.notes.length ? 'emptyFilter' : 'emptyNote'), btn('newNote', t('addNote'), 'ghost'))}</div>`}`;
   },
 
@@ -622,28 +708,45 @@ const V = {
 const contactChip = c => { if (!c) return ''; const dg = c.replace(/[\s().-]/g, ''); return /^\+?\d{6,15}$/.test(dg) ? `<a class="chip" href="tel:${dg}">${ic('phone')}${esc(c)}</a>` : `<span class="chip still">${esc(c)}</span>`; };
 const langToggle = () => `<div class="lang" role="group" aria-label="${t('language')}">${['id', 'en'].map(l => `<button type="button" data-act="lang" data-id="${l}" aria-pressed="${st.lang === l}" aria-label="${l === 'id' ? 'Bahasa Indonesia' : 'English'}">${l.toUpperCase()}</button>`).join('')}</div>`;
 
+/* ---------- gifts & playlist ---------- */
+function giftView(tabs) {
+  const g = st.gifts, q = ui.q.trim().toLowerCase(), l = g.filter(x => (ui.giftF === 'all' || x.kind === ui.giftF) && (!q || [x.name, x.gift, x.note].join(' ').toLowerCase().includes(q))).sort((a, b) => a.name.localeCompare(b.name));
+  return `${pageHead('guests', 'gfSub', btn('newGift', t('addGift')))}${tabs}<section class="card stats three">${[['gMoney', money(giftMoney())], ['gItems', num(g.filter(x => x.kind === 'item').length)], ['gThanks', num(g.filter(x => !x.thanks).length)]].map(([k, v]) => `<div><span>${t(k)}</span><b>${v}</b></div>`).join('')}</section><p class="lede">${t('gNote')}</p>
+    ${g.length ? `<div class="tools">${searchBox('guestQ', ui.q, 'search')}</div><div class="pills" role="group" aria-label="${t('gkind')}">${['all', ...Object.keys(OPT.gkind)].map(v => pill('giftF', v, v === 'all' ? t('all') : o('gkind', v), ui.giftF === v)).join('')}</div>` : ''}
+    <div class="card list">${l.length ? l.map(x => `<div class="tx"><button type="button" class="check${x.thanks ? ' on' : ''}" data-act="thank" data-id="${x.id}" aria-pressed="${x.thanks}" title="${t('thanked')}" aria-label="${esc(t('thank', { x: x.name }))}"><i>${ic('tick')}</i></button><button type="button" class="row-main" data-act="editGift" data-id="${x.id}"><b>${esc(x.name)}</b><small>${o('side', x.side)}${x.thanks ? ' · ' + t('thanked') : ''}${x.note ? ' · ' + esc(x.note) : ''}</small></button><span class="pax"><b class="num">${x.kind === 'money' ? money(x.amt) : esc(x.gift || o('gkind', 'item'))}</b>${x.kind === 'item' && x.amt ? `<small>± ${money(x.amt)}</small>` : x.date ? `<small>${fmt(x.date)}</small>` : ''}</span></div>`).join('') : empty(t(g.length ? 'emptyFilter' : 'emptyGift'), g.length ? '' : btn('newGift', t('addGift'), 'ghost'))}</div>`;
+}
+const songsOf = m => st.songs.filter(x => x.mom === m);
+const songUrl = x => x.link || 'https://www.youtube.com/results?search_query=' + encodeURIComponent(`${x.title} ${x.artist}`.trim());
+function songView(tabs) {
+  return `${pageHead('notes', 'plSub', btn('newMoment', t('addMoment'), 'ghost') + btn('newSong', t('addSong')))}${tabs}${st.songs.length ? `<div class="tools">${btn('copySongs', t('copyList'), 'ghost sm', 'copy')}</div>` : ''}<div class="moments">${st.moments.map(m => { const l = songsOf(m.id), n = esc(momName(m)); return `<section class="card moment"><div class="item-top"><span class="tile">${ic(m.icon)}</span><div><h3>${n}</h3><p class="muted">${l.length ? t(l.length === 1 ? 'songs1' : 'songs', { x: l.length }) : t('noSong')}</p></div><button type="button" class="icon-btn" data-act="editMoment" data-id="${m.id}" aria-label="${t('edit')}: ${n}">${ic('edit')}</button><button type="button" class="icon-btn add-here" data-act="newSong" data-id="${m.id}" aria-label="${t('addSongTo', { x: n })}" title="${t('addSongTo', { x: n })}">${ic('plus')}</button></div>
+    ${l.length ? `<ol>${l.map((x, i) => `<li><span class="num">${i + 1}</span><button type="button" class="row-main" data-act="editSong" data-id="${x.id}"><b>${esc(x.title)}</b>${x.artist ? `<small>${esc(x.artist)}</small>` : ''}</button>${i ? `<button type="button" class="icon-btn" data-act="songUp" data-id="${x.id}" aria-label="${esc(t('moveUp', { x: x.title }))}">${ic('rise')}</button>` : ''}<a class="icon-btn" href="${esc(songUrl(x))}" target="_blank" rel="noopener noreferrer" aria-label="${t(x.link ? 'listen' : 'findSong')}: ${esc(x.title)}" title="${t(x.link ? 'listen' : 'findSong')}">${ic(x.link ? 'music' : 'search')}</a></li>`).join('')}</ol>` : ''}</section>`; }).join('')}</div>`;
+}
+
 /* ---------- budget tabs. data-live cells are patched in place while typing. ---------- */
 const variCell = x => { if (!x.est || !x.deal) return '<span class="dash">–</span>'; const v = x.est - x.deal; return `<span class="${v < 0 ? 'warn' : ''}">${v ? `${money(Math.abs(v))} <small>${t(v > 0 ? 'saved' : 'overBy')}</small>` : money(0)}</span>`; };
 function budSummary() {
-  const T = totals(), b = st.budget, free = b.cap - T.emer - T.plan, pc = v => (b.cap ? Math.max(0, Math.min(100, v / b.cap * 100)) : 0), planPc = Math.min(pc(T.plan), 100);
-  const row = x => { const paid = paidOf(x.id), rem = basis(x) - paid, n = esc(budName(x)); return `<div class="brow"><div class="bname"><span class="tile">${ic(x.icon)}</span><div><b>${n}</b>${x.note ? `<small>${esc(x.note)}</small>` : ''}</div></div>
+  const after = ui.scope === 'after', T = totals(ui.scope), b = { ...st.budget, cap: T.cap }, free = b.cap - T.emer - T.plan, pc = v => (b.cap ? Math.max(0, Math.min(100, v / b.cap * 100)) : 0), planPc = Math.min(pc(T.plan), 100);
+  const row = x => { const paid = paidOf(x.id), rem = basis(x) - paid, n = esc(budName(x)); return `<div class="brow"><div class="bname"><span class="tile">${ic(x.icon)}</span><div><b>${n}</b>${x.note ? `<small>${esc(x.note)}</small>` : ''}<select class="status mini b-${x.borne || 'none'}" data-ch="budBorne" data-id="${x.id}" aria-label="${t('borne')}: ${n}">${selOpts('borne', x.borne)}</select></div></div>
     <label data-l="${t('est')}"><input class="money" inputmode="numeric" data-ch="budEst" data-id="${x.id}" value="${x.est ? num(x.est) : ''}" placeholder="0" aria-label="${t('est')}: ${n}"></label>
     <label data-l="${t('deal')}"><input class="money" inputmode="numeric" data-ch="budDeal" data-id="${x.id}" value="${x.deal ? num(x.deal) : ''}" placeholder="0" aria-label="${t('dealFull')}: ${n}"></label>
     <div data-l="${t('vari')}"><span data-live="v${x.id}">${variCell(x)}</span></div><div data-l="${t('paid')}"><span data-live="p${x.id}">${paid ? money(paid) : '<span class="dash">–</span>'}</span></div><div data-l="${t('remain')}"><span data-live="r${x.id}">${basis(x) || paid ? `<b class="${rem < 0 ? 'warn' : ''}">${money(rem)}</b>` : '<span class="dash">–</span>'}</span></div>
     <div data-l="${t('status')}"><select class="status s-${x.status}" data-ch="budStatus" data-id="${x.id}" aria-label="${t('status')}: ${n}">${selOpts('pay', x.status)}</select></div>
     <button type="button" class="icon-btn" data-act="editItem" data-id="${x.id}" aria-label="${t('edit')}: ${n}">${ic('edit')}</button></div>`; };
   const table = l => `<div class="btable card"><div class="brow bhead" aria-hidden="true"><span>${t('item')}</span><span>${t('est')}</span><span>${t('deal')}</span><span>${t('vari')}</span><span>${t('paid')}</span><span>${t('remain')}</span><span>${t('status')}</span><span></span></div>${l.map(row).join('')}</div>`;
-  const main = b.items.filter(x => !x.hidden), hid = b.items.filter(x => x.hidden);
-  return `<section class="card cap"><div class="cap-top"><div><span>${t('cap')}</span><strong>${b.cap ? money(b.cap) : '–'}</strong></div>${btn('editCap', b.cap ? t('edit') : t('setCap'), b.cap ? 'ghost sm' : 'primary sm', b.cap ? 'edit' : 'plus')}</div>
-    ${b.cap ? `<div data-live="cap"><div class="meter"><i class="m1${free < 0 ? ' over' : ''}" style="width:${planPc}%"></i><i class="m2" style="width:${Math.min(pc(T.emer), 100 - planPc)}%"></i></div><div class="legend"><span><i class="m1${free < 0 ? ' over' : ''}"></i>${t('committed')} <b>${money(T.plan)}</b></span><span><i class="m2"></i>${t('emergency')} ${b.pct}% <b>${money(T.emer)}</b></span><span class="${free < 0 ? 'warn' : ''}"><i class="m3"></i>${t(free < 0 ? 'over' : 'free')} <b>${money(Math.abs(free))}</b></span></div></div>` : ''}</section>
-    <section class="card stats six" data-live="stats">${[['est', money(T.est)], ['dealFull', money(T.deal)], ['vari', T.hasVari ? `${money(Math.abs(T.vari))}${T.vari ? ` <small>${t(T.vari > 0 ? 'saved' : 'overBy')}</small>` : ''}` : '–', T.vari < 0], ['paid', money(T.paid)], ['remain', money(T.remain)], ['emergency', b.cap ? money(T.emer) : '–']].map(([k, v, w]) => `<div><span>${t(k)}</span><b class="${w ? 'warn' : ''}">${v}</b></div>`).join('')}</section>
+  const g = k => T.it.filter(x => x.grp === k), main = g('main'), hid = g('hidden'), aft = g('after');
+  return `<div class="view-by"><div class="lang" role="group" aria-label="${t('scopeL')}">${[['wed', 'scopeWed'], ['after', 'scopeAfter']].map(([v, k]) => `<button type="button" data-act="scope" data-id="${v}" aria-pressed="${ui.scope === v}">${t(k)}</button>`).join('')}</div></div>
+    <section class="card cap"><div class="cap-top"><div><span>${t(after ? 'capAfter' : 'cap')}</span><strong>${b.cap ? money(b.cap) : '–'}</strong></div>${btn('editCap', b.cap ? t('edit') : t('setCap'), b.cap ? 'ghost sm' : 'primary sm', b.cap ? 'edit' : 'plus')}</div>
+    ${b.cap ? `<div data-live="cap"><div class="meter"><i class="m1${free < 0 ? ' over' : ''}" style="width:${planPc}%"></i><i class="m2" style="width:${Math.min(pc(T.emer), 100 - planPc)}%"></i></div><div class="legend"><span><i class="m1${free < 0 ? ' over' : ''}"></i>${t('committed')} <b>${money(T.plan)}</b></span>${after ? '' : `<span><i class="m2"></i>${t('emergency')} ${b.pct}% <b>${money(T.emer)}</b></span>`}<span class="${free < 0 ? 'warn' : ''}"><i class="m3"></i>${t(free < 0 ? 'over' : 'free')} <b>${money(Math.abs(free))}</b></span></div></div>` : ''}</section>
+    <section class="card stats six" data-live="stats">${[['est', money(T.est)], ['dealFull', money(T.deal)], ['vari', T.hasVari ? `${money(Math.abs(T.vari))}${T.vari ? ` <small>${t(T.vari > 0 ? 'saved' : 'overBy')}</small>` : ''}` : '–', T.vari < 0], ['paid', money(T.paid)], ['remain', money(T.remain)], after ? ['free', b.cap ? money(Math.max(0, free)) : '–'] : ['emergency', b.cap ? money(T.emer) : '–']].map(([k, v, w]) => `<div><span>${t(k)}</span><b class="${w ? 'warn' : ''}">${v}</b></div>`).join('')}</section>
+    <div class="sec-head"><h2>${t('split')} <span>${t('splitSub')}</span></h2></div><section class="card stats three split" data-live="split">${[['sBride', T.bride], ['sGroom', T.groom], ['sNone', T.open]].map(([k, v], i) => `<div><span>${t(k)}</span><b>${money(Math.round(v))}</b>${i < 2 && T.both ? `<small>${t('sHalf', { x: money(Math.round(T.both / 2)) })}</small>` : ''}</div>`).join('')}</section>
     <p class="lede">${t('variHelp')}${T.uncat ? ` <b>${t('uncat', { x: money(T.uncat) })}.</b>` : ''}</p>
-    ${main.length ? `<div class="sec-head"><h2>${t('mainItems')}</h2></div>${table(main)}` : ''}${hid.length ? `<div class="sec-head"><h2>${t('hidden')} <span>${t('hiddenSub')}</span></h2></div>${table(hid)}` : ''}`;
+    ${main.length ? `<div class="sec-head"><h2>${t('mainItems')}</h2></div>${table(main)}` : ''}${hid.length ? `<div class="sec-head"><h2>${t('hidden')} <span>${t('hiddenSub')}</span></h2></div>${table(hid)}` : ''}${aft.length ? `<div class="sec-head"><h2>${t('afterItems')} <span>${t('afterSub')}</span></h2></div>${table(aft)}` : ''}`;
 }
 function budFlow() {
-  const T = totals(), l = st.tx.filter(x => ui.txF === 'all' || x.type === ui.txF).sort((a, b) => b.date.localeCompare(a.date) || b.id.localeCompare(a.id));
-  return `<section class="card stats three"><div><span>${t('income')}</span><b>${money(T.income)}</b></div><div><span>${t('expense')}</span><b>${money(T.paid)}</b></div><div><span>${t('balance')}</span><b class="${T.bal < 0 ? 'warn' : ''}">${money(T.bal)}</b></div></section>
+  const gc = st.gifts.filter(x => x.kind === 'money' && x.amt).length, T = totals(), l = st.tx.filter(x => ui.txF === 'all' || x.type === ui.txF).sort((a, b) => b.date.localeCompare(a.date) || b.id.localeCompare(a.id));
+  return `<section class="card stats three"><div><span>${t('income')}</span><b>${money(T.income)}</b></div><div><span>${t('expense')}</span><b>${money(T.spent)}</b></div><div><span>${t('balance')}</span><b class="${T.bal < 0 ? 'warn' : ''}">${money(T.bal)}</b></div></section>
     ${st.tx.length ? `<div class="pills" role="group">${[['all', t('all')], ['in', t('addIn')], ['out', t('addOut')]].map(([v, n]) => pill('txF', v, n, ui.txF === v)).join('')}</div>` : ''}
+    ${giftMoney() && ui.txF !== 'out' ? `<button type="button" class="card tx gift-line" data-act="openGifts" data-id=""><span class="tile">${ic('gift')}</span><span class="row-main"><b>${t(gc === 1 ? 'gFlow1' : 'gFlow', { x: gc })}</b><small>${t('gFlowSub')}</small></span><b class="num">+${money(giftMoney())}</b></button>` : ''}
     <div class="card list">${l.length ? l.map(x => `<div class="tx"><span class="tile">${ic(x.type === 'in' ? 'down' : catIcon(x.cat))}</span><button type="button" class="row-main" data-act="editTx" data-id="${x.id}"><b>${esc(x.note || catName(x.cat))}</b><small>${fmt(x.date)} · ${esc(catName(x.cat))}${x.by ? ' · ' + esc(x.by) : ''}</small></button>${linkBtn(x.link, t('receiptShort'))}<b class="num">${x.type === 'in' ? '+' : '−'}${money(x.amt)}</b></div>`).join('') : empty(t(st.tx.length ? 'emptyFilter' : 'emptyTx'))}</div>`;
 }
 function budDue() {
@@ -721,24 +824,41 @@ const dlg = () => $('#dlg');
 function openForm({ title, fields, val = {}, onSave, onDelete }) {
   const inp = f => {
     const v = val[f.k] ?? '', c = `name="${f.k}" id="f-${f.k}" ${f.req ? 'required' : ''} ${f.help ? `aria-describedby="h-${f.k}"` : ''}`;
+    if (f.type === 'images') return `<span class="drop" data-imgs></span><input type="file" id="f-${f.k}" name="${f.k}" accept="image/*" multiple hidden>`;
     if (f.type === 'area') return `<textarea ${c} rows="${f.rows || 3}" maxlength="8000">${esc(v)}</textarea>`;
     if (f.type === 'select') return `<select ${c}>${f.opts.map(([k, l]) => `<option value="${esc(k)}"${k === v ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select>`;
     if (f.type === 'money') return `<input ${c} class="money" inputmode="numeric" autocomplete="off" value="${v ? num(v) : ''}" placeholder="0">`;
     if (f.type === 'number') return `<input ${c} type="number" inputmode="numeric" min="${f.min ?? 0}" max="${f.max ?? 9999}" value="${v || v === 0 && f.req ? v : ''}">`;
-    return `<input ${c} type="${f.type === 'date' ? 'date' : 'text'}" ${f.type === 'url' ? 'inputmode="url" placeholder="https://"' : ''} autocomplete="off" maxlength="${f.type === 'url' ? 2000 : 200}" value="${esc(v)}">`;
+    return `<input ${c} type="${f.type === 'date' ? 'date' : 'text'}" ${f.type === 'url' ? 'inputmode="url" placeholder="https://"' : ''} autocomplete="off" maxlength="${f.type === 'url' ? 2000 : 200}" value="${esc(v)}"${f.list ? ` list="l-${f.k}"` : ''}>${f.list ? `<datalist id="l-${f.k}">${f.list.map(n => `<option value="${esc(n)}">`).join('')}</datalist>` : ''}`;
   };
-  dlg().innerHTML = `<form novalidate><div class="dlg-head"><h2 id="dlgT">${title}</h2><button type="button" class="icon-btn" data-close aria-label="${t('close')}">${ic('x')}</button></div><div class="form-grid">${fields.map(f => `<label class="field${f.half ? '' : ' full'}"><span>${f.label}${f.req || f.type === 'select' ? '' : ` <i>${t('optional')}</i>`}</span>${inp(f)}${f.help ? `<small id="h-${f.k}">${f.help}</small>` : ''}</label>`).join('')}</div><div class="dlg-foot">${onDelete ? btn('', t('del'), 'text danger', 'trash', 'data-del') : ''}<span></span>${btn('', t('cancel'), 'ghost', '', 'data-close')}<button class="btn primary">${t('save')}</button></div></form>`;
-  const form = $('form', dlg());
+  dlg().innerHTML = `<form novalidate><div class="dlg-head"><h2 id="dlgT">${title}</h2><button type="button" class="icon-btn" data-close aria-label="${t('close')}">${ic('x')}</button></div><div class="form-grid">${fields.map(f => `<${f.type === 'images' ? 'div' : 'label'} class="field${f.half ? '' : ' full'}"><span>${f.label}${f.req || f.type === 'select' ? '' : ` <i>${t('optional')}</i>`}</span>${inp(f)}${f.help ? `<small id="h-${f.k}">${f.help}</small>` : ''}</${f.type === 'images' ? 'div' : 'label'}>`).join('')}</div><div class="dlg-foot">${onDelete ? btn('', t('del'), 'text danger', 'trash', 'data-del') : ''}<span></span>${btn('', t('cancel'), 'ghost', '', 'data-close')}<button class="btn primary">${t('save')}</button></div></form>`;
+  const form = $('form', dlg()), imgF = fields.find(f => f.type === 'images'), getImgs = imgF && wireImages(form, imgF.k, val[imgF.k] || []);
   form.onsubmit = e => {
     e.preventDefault();
-    for (const f of fields) { const el = form.elements[f.k]; el.setCustomValidity(''); if (f.req && !el.value.trim() || f.type === 'money' && f.req && !digits(el.value)) el.setCustomValidity(st.lang === 'en' ? 'Please fill this in.' : 'Bagian ini perlu diisi.'); else if (f.type === 'url' && el.value.trim() && !cleanUrl(el.value)) el.setCustomValidity(st.lang === 'en' ? 'Enter a valid web link.' : 'Masukkan tautan web yang valid.'); el.oninput = () => el.setCustomValidity(''); }
+    if (getImgs?.busy()) return;
+    for (const f of fields) { if (f.type === 'images') continue; const el = form.elements[f.k]; el.setCustomValidity(''); if (f.req && !el.value.trim() || f.type === 'money' && f.req && !digits(el.value)) el.setCustomValidity(st.lang === 'en' ? 'Please fill this in.' : 'Bagian ini perlu diisi.'); else if (f.type === 'url' && el.value.trim() && !cleanUrl(el.value)) el.setCustomValidity(st.lang === 'en' ? 'Enter a valid web link.' : 'Masukkan tautan web yang valid.'); el.oninput = () => el.setCustomValidity(''); }
     if (!form.reportValidity()) return;
-    const out = {}; fields.forEach(f => { const v = form.elements[f.k].value.trim(); out[f.k] = f.type === 'money' ? digits(v) : f.type === 'number' ? Math.max(0, Math.round(+v || 0)) : f.type === 'url' ? cleanUrl(v) : v; });
+    const out = {}; fields.forEach(f => { if (f.type === 'images') { out[f.k] = getImgs(); return; } const v = form.elements[f.k].value.trim(); out[f.k] = f.type === 'money' ? digits(v) : f.type === 'number' ? Math.max(0, Math.round(+v || 0)) : f.type === 'url' ? cleanUrl(v) : v; });
     dlg().close(); onSave(out);
   };
   if (onDelete) $('[data-del]', form).onclick = () => { dlg().close(); onDelete(); };
   $$('[data-close]', form).forEach(b => { b.onclick = () => dlg().close(); });
   dlg().showModal(); return form;
+}
+/* Image picker inside a form: upload, paste, remove. Returns a getter for the chosen ids. */
+function wireImages(form, k, start) {
+  let ids = start.filter(i => pics.urls.has(i)), busy = false; const box = $('[data-imgs]', form), inp = form.elements[k], saveBtn = $('.dlg-foot .primary', form);
+  const missing = start.filter(i => !pics.urls.has(i));
+  const draw = () => { box.innerHTML = ids.map((i, n) => `<span class="thumb"><img src="${pics.urls.get(i)}" alt=""><button type="button" data-rm="${i}" aria-label="${t('rmImg', { x: n + 1 })}">${ic('x')}</button></span>`).join('') + (ids.length < MAX_IMG ? `<button type="button" class="add-img" data-pick>${ic('image')}<span>${busy ? '…' : t('addImg')}</span></button>` : ''); saveBtn.disabled = busy; };
+  const add = async files => {
+    busy = true; draw(); let bad = '';
+    for (const file of files) { if (ids.length >= MAX_IMG) { bad = 'tImgMax'; break; } let data; try { data = await shrink(file); } catch { bad = 'tImgBad'; continue; } try { const id = 'i' + uid(); await pics.put(id, data); ids.push(id); } catch { bad = 'tImgStore'; break; } }
+    busy = false; if (form.isConnected) { draw(); if (bad) { const h = $(`#h-${k}`, form); h.textContent = t(bad); h.classList.add('warn'); } } navigator.storage?.persist?.().catch(() => {});
+  };
+  box.onclick = e => { const r = e.target.closest('[data-rm]'); if (r) { ids = ids.filter(i => i !== r.dataset.rm); draw(); $('[data-pick]', box)?.focus(); } else if (e.target.closest('[data-pick]')) inp.click(); };
+  inp.onchange = () => { const l = [...inp.files]; inp.value = ''; if (l.length) add(l); };
+  form.onpaste = e => { const l = [...(e.clipboardData?.files || [])].filter(f => f.type.startsWith('image/')); if (l.length) { e.preventDefault(); add(l); } };
+  draw(); return Object.assign(() => [...ids, ...missing].slice(0, MAX_IMG), { busy: () => busy });
 }
 function openConfirm(title, body, ok, fn) {
   dlg().innerHTML = `<form method="dialog"><div class="dlg-head"><h2 id="dlgT">${title}</h2></div><p class="confirm">${body}</p><div class="dlg-foot"><span></span><button class="btn ghost" autofocus>${t('cancel')}</button>${btn('', ok, 'primary', '', 'data-ok')}</div></form>`;
@@ -749,7 +869,7 @@ const digits = v => Math.min(Number(String(v).replace(/\D/g, '').slice(0, 15)) |
 /* ============================================================
    6. ACTIONS
    ============================================================ */
-const LISTS = { tasks: () => st.tasks, items: () => st.budget.items, tx: () => st.tx, pays: () => st.pays, vendors: () => st.vendors, pics: () => st.pics, guests: () => st.guests, notes: () => st.notes };
+const LISTS = { tasks: () => st.tasks, items: () => st.budget.items, tx: () => st.tx, pays: () => st.pays, vendors: () => st.vendors, pics: () => st.pics, guests: () => st.guests, gifts: () => st.gifts, moments: () => st.moments, songs: () => st.songs, notes: () => st.notes };
 const find = (l, id) => LISTS[l]().find(x => x.id === id);
 function remove(l, id, label) {
   const list = LISTS[l](), i = list.findIndex(x => x.id === id); if (i < 0) return;
@@ -762,17 +882,39 @@ function advance(cat) { const b = bud(cat); if (!b) return; const n = st.tx.filt
 const catOpts = (v, blank = true) => [...st.budget.items.map(x => [x.id, budName(x)]), ...(blank || !bud(v) ? [['', t('none')]] : [])];
 const optList = s => Object.keys(OPT[s]).map(k => [k, o(s, k)]);
 
-function taskForm(x) {
-  const title0 = x ? taskTitle(x) : '', note0 = x ? taskNote(x) : '';
-  const f = openForm({ title: t(x ? 'editTask' : 'addTask'), val: x ? { title: title0, note: note0, due: x.due, ph: x.ph } : { ph: ui.taskP !== 'all' ? ui.taskP : currentPhase() || 'p1' }, fields: [{ k: 'title', label: t('task'), req: 1 }, { k: 'ph', label: t('phase'), type: 'select', opts: optList('phase'), half: 1 }, { k: 'due', label: t('due'), type: 'date', half: 1, help: x && (x.m || x.d !== undefined) ? t('dueAuto') : '' }, { k: 'note', label: t('note'), type: 'area' }],
-    onSave: v => { const same = x?.k && v.title === title0 && !x.title; upsert('tasks', x, { ph: v.ph, due: v.due, title: same ? '' : v.title, ...(x && v.note === note0 ? {} : { note: v.note, noteSet: true }), ...(x ? {} : { k: '', icon: 'heart', done: false }) }); },
+const whenOpts = x => [...Array.from({ length: Math.max(st.plan.len, x?.m || 0, x ? monthOf(x) : 0) }, (_, i) => i + 1).reverse().map(n => ['m' + n, `H-${n} ${L() ? (n === 1 ? 'month' : 'months') : 'bulan'}${st.profile.date ? ` (${fmtMonth(minusMonths(st.profile.date, n))})` : ''}`]), ...[...new Set([7, 3, 2, 1, 0, ...(x && !x.m && x.d !== undefined ? [x.d] : [])])].sort((p, q) => q - p).map(n => ['d' + n, n ? `H-${n} ${L() ? (n === 1 ? 'day' : 'days') : 'hari'}` : t('dDay')])];
+const whenOf = x => { if (x.due && st.profile.date) { const n = bucket(x.due); return n ? 'm' + n : 'd' + [7, 3, 2, 1, 0].find(v => v <= Math.max(0, dayDiff(x.due, st.profile.date))); } return x.m ? 'm' + x.m : 'd' + (x.d || 0); };
+function taskForm(x, key = '') {
+  const title0 = x ? taskTitle(x) : '', note0 = x ? taskNote(x) : '', { len, b, c } = st.plan, k = key || (ui.taskP !== 'all' ? ui.taskP : ''), def = { p1: 'm' + len, p2: 'm' + b, p3: 'm' + c, pd: 'd7', m0: 'd7' }[k] || k || (nowMonth() === 0 ? 'd7' : 'm' + (nowMonth() || len)), when0 = x ? whenOf(x) : def;
+  const f = openForm({ title: t(x ? 'editTask' : 'addTask'), val: x ? { title: title0, note: note0, due: x.due, when: when0 } : { when: when0 }, fields: [{ k: 'title', label: t('task'), req: 1 }, { k: 'when', label: t('when'), type: 'select', opts: whenOpts(x), half: 1 }, { k: 'due', label: t('due'), type: 'date', half: 1, help: t('dueAuto') }, { k: 'note', label: t('note'), type: 'area' }],
+    onSave: v => { const same = x?.k && v.title === title0 && !x.title, n = +v.when.slice(1), moved = !x || v.when !== when0; upsert('tasks', x, { ...(moved ? (v.when[0] === 'm' ? { m: n, d: undefined } : { m: undefined, d: n }) : {}), ...(x && moved ? { own: true } : {}), due: v.due, title: same ? '' : v.title, ...(x && v.note === note0 ? {} : { note: v.note, noteSet: true }), ...(x ? {} : { k: '', icon: 'heart', done: false }) }); },
     onDelete: x && (() => remove('tasks', x.id, title0)) });
-  f.elements.due.addEventListener('change', e => { if (st.profile.date && parseDate(e.target.value)) f.elements.ph.value = phaseFor(e.target.value); });
+  f.elements.due.addEventListener('change', e => { if (st.profile.date && parseDate(e.target.value)) { const w = whenOf({ due: e.target.value }); if ([...f.elements.when.options].some(op => op.value === w)) f.elements.when.value = w; } });
+  f.elements.when.addEventListener('change', () => { f.elements.due.value = ''; });
+}
+function planForm() {
+  const p0 = st.plan, f = openForm({ title: t('planEdit'), val: p0, fields: [{ k: 'len', label: t('planLen'), type: 'number', min: 3, max: 36, req: 1, help: t('planHelp') }, { k: 'b', label: t('planB'), type: 'number', min: 2, max: 35, req: 1, half: 1, help: t('planPhaseHelp') }, { k: 'c', label: t('planC'), type: 'number', min: 1, max: 34, req: 1, half: 1 }],
+    onSave: v => {
+      const len = Math.min(36, Math.max(3, v.len)), b = Math.min(len - 1, Math.max(2, v.b)), c = Math.min(b - 1, Math.max(1, v.c));
+      if (len !== p0.len) st.tasks.forEach(x => { if (x.m) { const sd = !x.own && seedOf(SEED_TASKS, x.k)?.[3].m; x.m = sd ? fit(sd, len, SEED_LEN) : fit(x.m, len, p0.len); } });
+      st.plan = { ...p0, len, b, c }; ui.taskP = 'all'; commit(t('tPlan', { x: len }));
+    } });
+  f.elements.len.addEventListener('change', e => { const n = Math.min(36, Math.max(3, +e.target.value || 12)); f.elements.b.value = Math.max(2, Math.round(n * 2 / 3)); f.elements.c.value = Math.max(1, Math.round(n / 3)); });
 }
 function itemForm(x) {
   const n0 = x ? budName(x) : '';
-  openForm({ title: t(x ? 'editItem' : 'addItem'), val: x ? { ...x, name: n0, hidden: x.hidden ? '1' : '' } : {}, fields: [{ k: 'name', label: t('item'), req: 1 }, { k: 'est', label: t('est'), type: 'money', half: 1 }, { k: 'deal', label: t('dealFull'), type: 'money', half: 1 }, { k: 'hidden', label: t('isHidden'), type: 'select', opts: [['', t('mainItems')], ['1', t('hidden')]] }, { k: 'note', label: t('note'), type: 'area' }],
-    onSave: v => upsert('items', x, { ...v, hidden: !!v.hidden, name: x?.k && v.name === n0 && !x.name ? '' : v.name, ...(x ? {} : { k: '', icon: 'tag', status: 'none' }) }), onDelete: x && (() => remove('items', x.id, n0)) });
+  openForm({ title: t(x ? 'editItem' : 'addItem'), val: x ? { ...x, name: n0 } : { grp: ui.scope === 'after' ? 'after' : 'main', borne: '' }, fields: [{ k: 'name', label: t('item'), req: 1 }, { k: 'est', label: t('est'), type: 'money', half: 1 }, { k: 'deal', label: t('dealFull'), type: 'money', half: 1 }, { k: 'grp', label: t('isHidden'), type: 'select', opts: optList('grp'), half: 1 }, { k: 'borne', label: t('borne'), type: 'select', opts: optList('borne'), half: 1 }, { k: 'note', label: t('note'), type: 'area' }],
+    onSave: v => { ui.scope = v.grp === 'after' ? 'after' : 'wed'; upsert('items', x, { ...v, name: x?.k && v.name === n0 && !x.name ? '' : v.name, ...(x ? {} : { k: '', icon: 'tag', status: 'none' }) }); }, onDelete: x && (() => remove('items', x.id, n0)) });
+}
+const giftForm = x => openForm({ title: t(x ? 'editGift' : 'addGift'), val: x || { kind: ui.giftF === 'item' ? 'item' : 'money', side: 'friends', date: '' }, fields: [{ k: 'name', label: t('giver'), req: 1, list: st.guests.map(g => g.name) }, { k: 'kind', label: t('gkind'), type: 'select', opts: optList('gkind'), half: 1 }, { k: 'side', label: t('side'), type: 'select', opts: optList('side'), half: 1 }, { k: 'amt', label: `${t('gamt')} (${st.cur})`, type: 'money' }, { k: 'gift', label: t('gitem') }, { k: 'date', label: t('date'), type: 'date' }, { k: 'note', label: t('note') }],
+  onSave: v => upsert('gifts', x, { ...v, ...(x ? {} : { thanks: false }) }), onDelete: x && (() => remove('gifts', x.id, x.name)) });
+const songForm = (x, mom) => openForm({ title: t(x ? 'editSong' : 'addSong'), val: x || { mom: mom || st.moments[0]?.id }, fields: [{ k: 'title', label: t('song'), req: 1 }, { k: 'artist', label: t('artist') }, { k: 'mom', label: t('moment'), type: 'select', opts: st.moments.map(m => [m.id, momName(m)]) }, { k: 'link', label: t('slink'), type: 'url' }],
+  onSave: v => upsert('songs', x, v), onDelete: x && (() => remove('songs', x.id, x.title)) });
+function momentForm(x) {
+  const n0 = x ? momName(x) : '';
+  openForm({ title: t(x ? 'editMoment' : 'addMoment'), val: { name: n0 }, fields: [{ k: 'name', label: t('mname'), req: 1 }], onSave: v => upsert('moments', x, { name: x?.k && v.name === n0 && !x.name ? '' : v.name, ...(x ? {} : { k: '', icon: 'music' }) }),
+    /* a moment that still has songs can't be deleted, so no song is ever orphaned */
+    onDelete: x && !songsOf(x.id).length && (() => remove('moments', x.id, n0)) });
 }
 function txForm(type, x) {
   openForm({ title: t(x ? 'editTx' : type === 'in' ? 'newIn' : 'newOut'), val: x || { date: today(), cat: type === 'in' ? 'in_savings' : st.budget.items[0]?.id || '' }, fields: [{ k: 'amt', label: `${t('amount')} (${st.cur})`, type: 'money', req: 1, half: 1 }, { k: 'date', label: t('date'), type: 'date', req: 1, half: 1 }, { k: 'cat', label: t('category'), type: 'select', opts: type === 'in' ? optList('incat') : catOpts() }, { k: 'note', label: t('desc') }, { k: 'by', label: t(type === 'in' ? 'receiver' : 'payer') }, { k: 'link', label: t('receipt'), type: 'url' }],
@@ -780,8 +922,8 @@ function txForm(type, x) {
 }
 const payForm = x => openForm({ title: t(x ? 'editPay' : 'addPay'), val: x || { due: '', kind: 'dp', cat: st.budget.items[0]?.id || '' }, fields: [{ k: 'title', label: t('payTitle'), req: 1 }, { k: 'amt', label: `${t('amount')} (${st.cur})`, type: 'money', req: 1, half: 1 }, { k: 'due', label: t('due'), type: 'date', req: 1, half: 1 }, { k: 'kind', label: t('kind'), type: 'select', opts: optList('kind'), half: 1 }, { k: 'cat', label: t('category'), type: 'select', opts: catOpts(), half: 1 }],
   onSave: v => { const tx = x?.paid && find('tx', x.txId); if (tx) Object.assign(tx, { amt: v.amt, cat: v.cat }); upsert('pays', x, { ...v, ...(x ? {} : { paid: false, txId: '' }) }); }, onDelete: x && (() => remove('pays', x.id, x.title)) });
-const vendorForm = x => openForm({ title: t(x ? 'editVendor' : 'addVendor'), val: x || { status: 'research', cat: st.budget.items[0]?.id || '' }, fields: [{ k: 'name', label: t('vname'), req: 1 }, { k: 'cat', label: t('category'), type: 'select', opts: catOpts(), half: 1 }, { k: 'status', label: t('status'), type: 'select', opts: optList('vstat'), half: 1 }, { k: 'contact', label: t('contact') }, { k: 'quote', label: `${t('quote')} (${st.cur})`, type: 'money' }, { k: 'link', label: t('contract'), type: 'url' }, { k: 'note', label: t('note'), type: 'area' }],
-  onSave: v => { ui.venF = ui.venF === v.status ? ui.venF : 'all'; upsert('vendors', x, v); }, onDelete: x && (() => remove('vendors', x.id, x.name)) });
+const vendorForm = (x, cat) => openForm({ title: t(x ? 'editVendor' : 'addVendor'), val: x || { status: 'research', plan: 'ABC'[st.vendors.filter(v => v.cat === cat).length] || '', cat: cat ?? 'b_venue' }, fields: [{ k: 'name', label: t('vname'), req: 1 }, { k: 'cat', label: t('category'), type: 'select', opts: catOpts() }, { k: 'plan', label: 'Plan', type: 'select', opts: optList('plan'), half: 1 }, { k: 'status', label: t('status'), type: 'select', opts: optList('vstat'), half: 1 }, { k: 'contact', label: t('contact') }, { k: 'quote', label: `${t('quote')} (${st.cur})`, type: 'money' }, { k: 'link', label: t('contract'), type: 'url' }, { k: 'note', label: t('note'), type: 'area' }],
+  onSave: v => { Object.assign(ui, { venF: 'all', vcat: 'all', vplan: 'all', vq: '' }); upsert('vendors', x, v); }, onDelete: x && (() => remove('vendors', x.id, x.name)) });
 function picForm(x) {
   const r0 = x ? picRole(x) : '', n0 = x ? picNote(x) : '';
   openForm({ title: t(x ? 'editPic' : 'addPic'), val: x ? { ...x, role: r0, note: n0 } : {}, fields: [{ k: 'role', label: t('role'), req: 1 }, { k: 'name', label: t('picName'), half: 1 }, { k: 'phone', label: t('phone'), half: 1 }, { k: 'note', label: t('brief'), type: 'area' }],
@@ -789,25 +931,32 @@ function picForm(x) {
 }
 const guestForm = x => openForm({ title: t(x ? 'editGuest' : 'addGuest'), val: x || { inv: 1, per: 2, side: ui.side !== 'all' ? ui.side : 'bride', rsvp: 'pending' }, fields: [{ k: 'name', label: t('guestName'), req: 1 }, { k: 'side', label: t('side'), type: 'select', opts: optList('side'), half: 1 }, { k: 'rsvp', label: 'RSVP', type: 'select', opts: optList('rsvp'), half: 1 }, { k: 'inv', label: t('invites'), type: 'number', min: 1, req: 1, half: 1 }, { k: 'per', label: t('per'), type: 'number', min: 1, max: 999, req: 1, half: 1 }, { k: 'pax', label: t('pax'), type: 'number', max: 99999, help: t('paxHelp') }, { k: 'note', label: t('note') }],
   onSave: v => upsert('guests', x, v), onDelete: x && (() => remove('guests', x.id, x.name)) });
-const noteForm = x => openForm({ title: t(x ? 'editNote' : 'addNote'), val: x ? { ...x, pin: x.pin ? '1' : '' } : { type: ui.noteF !== 'all' ? ui.noteF : 'mood' }, fields: [{ k: 'title', label: t('ntitle'), req: 1 }, { k: 'type', label: t('category'), type: 'select', opts: optList('ntype'), half: 1 }, { k: 'pin', label: t('pinned'), type: 'select', opts: [['', t('no')], ['1', t('yes')]], half: 1 }, { k: 'body', label: t('body'), type: 'area', rows: 5, help: t('bodyHelp') }, { k: 'link', label: t('nlink'), type: 'url' }],
+const noteForm = x => openForm({ title: t(x ? 'editNote' : 'addNote'), val: x ? { ...x, pin: x.pin ? '1' : '' } : { type: ui.noteF !== 'all' ? ui.noteF : 'mood' }, fields: [{ k: 'title', label: t('ntitle'), req: 1 }, { k: 'type', label: t('category'), type: 'select', opts: optList('ntype'), half: 1 }, { k: 'pin', label: t('pinned'), type: 'select', opts: [['', t('no')], ['1', t('yes')]], half: 1 }, { k: 'imgs', label: t('images'), type: 'images', help: t('imgHelp') }, { k: 'body', label: t('body'), type: 'area', rows: 5, help: t('bodyHelp') }, { k: 'link', label: t('nlink'), type: 'url' }],
   onSave: v => upsert('notes', x, { ...v, pin: !!v.pin, ...(x ? {} : { at: today() }) }), onDelete: x && (() => remove('notes', x.id, x.title)) });
 
 const setUi = k => d => { ui[k] = d.id; render(); };
 const A = {
   go: d => go(d.id),
-  quick: d => (d.id === 'timeline' ? go('timeline', { taskF: 'all', taskP: currentPhase() || 'p1' }) : d.id === 'checklist' ? go('timeline', { taskF: 'todo', taskP: 'all' }) : go(d.id)),
+  planMode: d => { st.plan.mode = d.id; ui.taskP = 'all'; commit(); }, editPlan: () => planForm(), scope: setUi('scope'), gtab: d => { ui.q = ''; setUi('gtab')(d); }, giftF: setUi('giftF'), ntab: setUi('ntab'),
+  openGifts: () => go('guests', { gtab: 'gift', q: '', giftF: 'money' }),
+  newGift: () => giftForm(), editGift: d => giftForm(find('gifts', d.id)), thank: d => { const x = find('gifts', d.id); x.thanks = !x.thanks; commit(t('tSaved')); },
+  newSong: d => (st.moments.length ? songForm(null, d.id) : momentForm()), editSong: d => songForm(find('songs', d.id)), newMoment: () => momentForm(), editMoment: d => momentForm(find('moments', d.id)),
+  songUp: d => { const x = find('songs', d.id), l = songsOf(x.mom), prev = l[l.indexOf(x) - 1]; if (!prev) return; const a = st.songs.indexOf(prev), b = st.songs.indexOf(x); [st.songs[a], st.songs[b]] = [x, prev]; commit(); },
+  copySongs: async () => { const txt = st.moments.filter(m => songsOf(m.id).length).map(m => `${momName(m)}\n${songsOf(m.id).map((x, i) => `${i + 1}. ${x.title}${x.artist ? ' - ' + x.artist : ''}${x.link ? '\n   ' + x.link : ''}`).join('\n')}`).join('\n\n'); try { await navigator.clipboard.writeText(txt); toast(t('tCopied')); } catch { toast(t('tCopyBad')); } },
+  viewImg: d => { const x = find('notes', d.k); dlg().innerHTML = `<form method="dialog" class="viewer"><div class="dlg-head"><h2 id="dlgT">${esc(x.title)}</h2><button class="icon-btn" aria-label="${t('close')}">${ic('x')}</button></div><img src="${pics.urls.get(d.id)}" alt="${esc(x.title)}"></form>`; dlg().showModal(); },
+  quick: d => (d.id === 'timeline' ? go('timeline', { taskF: 'all', taskP: nowMonth() === null ? 'all' : groupKey(nowMonth()) }) : d.id === 'checklist' ? go('timeline', { taskF: 'todo', taskP: 'all' }) : go(d.id, d.id === 'guests' ? { gtab: 'guest' } : { ntab: 'note' })),
   openDue: () => go('budget', { bud: 'due' }),
   lang: d => { st.lang = d.id; commit(); if (tourI >= 0) showTour(tourI); },
   bell: () => ($('#pop').hidden ? openPop() : closePop()),
   taskF: setUi('taskF'), taskP: setUi('taskP'), budTab: setUi('bud'), txF: setUi('txF'), venTab: setUi('ven'), venF: setUi('venF'), side: setUi('side'), rsvp: setUi('rsvp'), noteF: setUi('noteF'),
   toggleTask: d => { const x = find('tasks', d.id); x.done = !x.done; commit(t(x.done ? 'tDone' : 'tUndone')); },
-  newTask: () => taskForm(), editTask: d => taskForm(find('tasks', d.id)),
+  newTask: d => taskForm(null, d.id), editTask: d => taskForm(find('tasks', d.id)),
   newItem: () => itemForm(), editItem: d => itemForm(find('items', d.id)),
-  editCap: () => openForm({ title: t('cap'), val: st.budget, fields: [{ k: 'cap', label: `${t('cap')} (${st.cur})`, type: 'money', req: 1 }, { k: 'pct', label: t('capPct'), type: 'number', max: 100, req: 1 }], onSave: v => { Object.assign(st.budget, { cap: v.cap, pct: Math.min(v.pct, 100) }); commit(t('tSaved')); } }),
+  editCap: () => { const after = ui.scope === 'after', k = after ? 'capAfter' : 'cap'; openForm({ title: t(k), val: st.budget, fields: [{ k, label: `${t(k)} (${st.cur})`, type: 'money', req: 1 }, ...(after ? [] : [{ k: 'pct', label: t('capPct'), type: 'number', max: 100, req: 1 }])], onSave: v => { Object.assign(st.budget, v, after ? {} : { pct: Math.min(v.pct, 100) }); commit(t('tSaved')); } }); },
   newIn: () => txForm('in'), newOut: () => txForm('out'), editTx: d => { const x = find('tx', d.id); txForm(x.type, x); },
   newPay: () => payForm(), editPay: d => payForm(find('pays', d.id)),
   togglePay: d => { const x = find('pays', d.id); x.paid = !x.paid; if (x.paid) { x.txId = uid(); st.tx.push({ id: x.txId, date: today(), type: 'out', cat: x.cat, amt: x.amt, by: '', link: '', note: x.title }); advance(x.cat); } else { st.tx = st.tx.filter(y => y.id !== x.txId); x.txId = ''; } commit(t(x.paid ? 'tPaid' : 'tUnpaid')); },
-  newVendor: () => vendorForm(), editVendor: d => vendorForm(find('vendors', d.id)),
+  newVendor: d => vendorForm(null, d.id), editVendor: d => vendorForm(find('vendors', d.id)),
   useDeal: d => { const x = find('vendors', d.id), b = bud(x.cat); b.deal = x.quote; commit(t('tDeal', { x: budName(b) })); },
   newPic: () => picForm(), editPic: d => picForm(find('pics', d.id)),
   newGuest: () => guestForm(), editGuest: d => guestForm(find('guests', d.id)),
@@ -816,21 +965,22 @@ const A = {
   avatar: d => { Object.assign(st.profile, { avatar: d.id, photo: '' }); commit(t('tSaved')); },
   pickPhoto: () => $('#photoFile').click(), removePhoto: () => { st.profile.photo = ''; commit(t('tSaved')); },
   tour: () => startTour(), pickImport: () => $('#importFile').click(),
-  export: () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(st, null, 2)], { type: 'application/json' })); a.download = `vowly-planner-${today()}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); toast(t('tExported')); },
-  reset: () => openConfirm(t('resetQ'), t('resetBody'), t('resetOk'), () => { st = freshState(st.lang); store.del(TOUR_KEY); save(); go('home', { taskF: 'all', taskP: 'all', bud: 'sum', txF: 'all', ven: 'vendor', venF: 'all', side: 'all', rsvp: 'all', q: '', noteF: 'all' }); toast(t('tReset')); startTour(); })
+  export: () => { const images = Object.fromEntries(st.notes.flatMap(x => x.imgs).filter(i => pics.urls.has(i)).map(i => [i, pics.urls.get(i)])), a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify({ ...st, images }, null, 2)], { type: 'application/json' })); a.download = `vowly-planner-${today()}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); toast(t('tExported')); },
+  reset: () => openConfirm(t('resetQ'), t('resetBody'), t('resetOk'), () => { st = freshState(st.lang); pics.clear().catch(() => {}); store.del(TOUR_KEY); save(); go('home', { scope: 'wed', vq: '', vcat: 'all', vplan: 'all', gtab: 'guest', giftF: 'all', ntab: 'note', taskF: 'all', taskP: 'all', bud: 'sum', txF: 'all', ven: 'vendor', venF: 'all', side: 'all', rsvp: 'all', q: '', noteF: 'all' }); toast(t('tReset')); startTour(); })
 };
 /* change handlers */
 const CH = {
   profile: (d, el) => { const v = el.value.trim(); if (d.id === 'date') { if (v && !parseDate(v)) return; if (v !== st.profile.date) st.profile.planStart = v ? today() : ''; } st.profile[d.id] = v; save(); renderShell(); toast(t('tSaved')); },
   cur: (d, el) => { st.cur = el.value; commit(t('tSaved')); },
   budEst: (d, el) => { bud(d.id).est = digits(el.value); save(); patchLive(); }, budDeal: (d, el) => { bud(d.id).deal = digits(el.value); save(); patchLive(); },
+  budBorne: (d, el) => { bud(d.id).borne = el.value; commit(t('tSaved')); }, venCat: (d, el) => { ui.vcat = el.value; render(); }, venPlan: (d, el) => { ui.vplan = el.value; render(); }, vendorPlan: (d, el) => { find('vendors', d.id).plan = el.value; commit(t('tSaved')); },
   budStatus: (d, el) => { bud(d.id).status = el.value; commit(t('tSaved')); },
   vendorStatus: (d, el) => { find('vendors', d.id).status = el.value; commit(t('tSaved')); }, guestRsvp: (d, el) => { find('guests', d.id).rsvp = el.value; commit(t('tSaved')); },
   photo: async (d, el) => {
     const f = el.files[0]; el.value = ''; if (!f) return; const u = URL.createObjectURL(f);
     try { const img = new Image(); img.src = u; await img.decode(); const s = Math.min(img.naturalWidth, img.naturalHeight), c = document.createElement('canvas'); c.width = c.height = 480; const g = c.getContext('2d'); g.fillStyle = '#FFFFFF'; g.fillRect(0, 0, 480, 480); g.drawImage(img, (img.naturalWidth - s) / 2, (img.naturalHeight - s) / 2, s, s, 0, 0, 480, 480); st.profile.photo = c.toDataURL('image/jpeg', .85); commit(); toast(t('tPhoto')); } catch { toast(t('tPhotoBad')); } finally { URL.revokeObjectURL(u); }
   },
-  import: async (d, el) => { const f = el.files[0]; el.value = ''; if (!f) return; let n = null; try { n = normalise(JSON.parse(await f.text())); } catch { /* handled below */ } if (!n) return toast(t('tBadFile')); openConfirm(t('importQ'), t('importBody'), t('importOk'), () => { st = n; commit(t('tImported')); }); }
+  import: async (d, el) => { const f = el.files[0]; el.value = ''; if (!f) return; let n = null, images = {}; try { const raw = JSON.parse(await f.text()); n = normalise(raw); images = raw.images || {}; } catch { /* handled below */ } if (!n) return toast(t('tBadFile')); openConfirm(t('importQ'), t('importBody'), t('importOk'), async () => { st = n; ui.taskP = 'all'; let ok = true; for (const i of new Set(n.notes.flatMap(x => x.imgs))) if (typeof images[i] === 'string' && IMG_RE.test(images[i])) try { await pics.put(i, images[i]); } catch { ok = false; } commit(t(ok ? 'tImported' : 'tImgStore')); }); }
 };
 
 /* ============================================================
@@ -844,7 +994,7 @@ const TOUR = [
   { view: 'budget', el: () => $('#budTabs'), t: 't3', b: 't3b' },
   { view: 'home', el: () => $('#avatarBtn'), t: 't4', b: 't4b' }
 ];
-function startTour() { closeFab(); closePop(); ui.bud = 'sum'; showTour(0); }
+function startTour() { closeFab(); closePop(); ui.bud = 'sum'; ui.scope = 'wed'; showTour(0); }
 function endTour(toSettings) { tourI = -1; store.set(TOUR_KEY, '1'); $('#tour').hidden = true; $('#app').inert = false; go(toSettings ? 'settings' : 'home'); if (toSettings) $('#pf-name').focus({ preventScroll: true }); }
 function showTour(i) {
   tourI = i; const s = TOUR[i], val = x => (typeof x === 'function' ? x() : x), last = i === TOUR.length - 1;
@@ -877,6 +1027,7 @@ document.addEventListener('change', e => { const k = e.target.dataset?.ch; if (k
 document.addEventListener('input', e => {
   const el = e.target;
   if (el.dataset.in === 'guestQ') { ui.q = el.value; render(); }
+  if (el.dataset.in === 'venQ') { ui.vq = el.value; render(); }
   if (el.classList.contains('money')) { const right = el.value.slice(el.selectionStart).replace(/\D/g, '').length, n = digits(el.value); el.value = n ? num(n) : ''; let p = el.value.length, k = right; while (p > 0 && k > 0) { p--; if (/\d/.test(el.value[p])) k--; } el.setSelectionRange(p, p); }
 });
 document.addEventListener('keydown', e => {
@@ -889,12 +1040,13 @@ addEventListener('resize', placeTour);
 addEventListener('scroll', placeTour, { passive: true });
 const route = () => { const v = location.hash.slice(1); ui.view = VIEWS.includes(v) ? v : 'home'; };
 addEventListener('popstate', () => { route(); closeFab(); closePop(); render(); });
-addEventListener('storage', e => { if (e.key === KEY && !dlg().open) { st = loadState() || st; render(); } });
+addEventListener('storage', e => { if (e.key === KEY && !dlg().open) { st = loadState() || st; pics.load().catch(() => {}).then(render); } });
 /* keep the countdown live across midnight */
 let day = today(); const tick = () => { if (day !== today() && !dlg().open) { day = today(); render(); } };
 setInterval(tick, 30000); document.addEventListener('visibilitychange', tick);
 
 route(); setFab(false); render();
+if (st.notes.some(x => x.imgs.length)) pics.load().then(render).catch(() => {});
 if (!store.get(TOUR_KEY)) (document.fonts?.ready || Promise.resolve()).then(startTour);
 </script>
 </body>
