@@ -22,6 +22,4 @@ Open `index.html` in a browser, or publish it with GitHub Pages: **Settings → 
 
 Data stays in your browser on your device: text in `localStorage`, note images in IndexedDB. Use **Settings → Export JSON** to back it up (images included) or move it to another device. Backups from the first version still import. Vowly reminds you to back up after a lot of changes.
 
-To switch on the Instagram and email icons in the footer, fill in `LINKS` in the script section of `index.html`.
-
-Embedded fonts: Ibarra Real Nova and Karla (SIL Open Font License 1.1).
+Embedded fonts: Red Hat Display and Red Hat Text (SIL Open Font License 1.1).
