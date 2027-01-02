@@ -24,4 +24,4 @@ Data stays in your browser on your device: text in `localStorage`, note images i
 
 To switch on the Instagram and email icons in the footer, fill in `LINKS` in the script section of `index.html`.
 
-Embedded fonts: Ibarra Real Nova, Karla, Pinyon Script and Nanum Pen Script (SIL Open Font License 1.1).
+Embedded fonts: Ibarra Real Nova and Karla (SIL Open Font License 1.1).
